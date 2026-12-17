@@ -1,0 +1,3483 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ============ SEO: edit title, description and URL ============ -->
+  <title>Divanjal Nexsys | Connecting Hearts with Infinite Tech</title>
+  <meta name="description" content="Divanjal Nexsys: Hindi-friendly school & coaching ERP, websites, custom software and AI automation from Jabalpur, India.">
+  <meta name="theme-color" content="#071A47">
+  <link rel="canonical" href="https://www.divanjalnexsys.com/">
+  <meta property="og:title" content="Divanjal Nexsys: Connecting Hearts with Infinite Tech">
+  <meta property="og:type" content="website">
+  <link rel="icon" id="favicon">
+
+  <!-- Poppins font (needs internet) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet">
+
+  <!-- Google "business" data. Update phone/email here if they change. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Divanjal Nexsys",
+    "legalName": "Sree Divanjal Nexusystem (OPC) Private Limited",
+    "url": "https://www.divanjalnexsys.com/",
+    "telephone": "+91 88154166184",
+    "email": "hello@divanjalnexsys.com",
+    "slogan": "Connecting Hearts with Infinite Tech",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Jabalpur",
+      "addressRegion": "Madhya Pradesh",
+      "addressCountry": "IN"
+    }
+  }
+  </script>
+
+  <style>
+/* =====================================================
+   DIVANJAL NEXSYS: STYLESHEET
+   Edit colours in :root. Each block below has a heading.
+   ===================================================== */
+
+/* ========== DESIGN TOKENS: colours & gradient. Change brand colours here. ========== */
+
+:root {
+  --navy: #0B1F4D;
+  --deep: #071A47;
+  --blue: #0A6CFF;
+  --sky: #38BDF8;
+  --cyan: #00D8FF;
+  --ice: #F2F8FF;
+  --slate: #51607F;
+  --line: #dce8f8;
+  --g: linear-gradient(135deg, #0A6CFF, #00D8FF);
+}
+
+/* ========== RESET & BASE STYLES ========== */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 78px;
+}
+body {
+  font-family: Poppins, system-ui, sans-serif;
+  color: var(--navy);
+  line-height: 1.6;
+  background: #fff;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+button {
+  font-family: inherit;
+}
+.w {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 22px;
+}
+:focus-visible {
+  outline: 3px solid var(--cyan);
+  outline-offset: 3px;
+}
+svg.i {
+  width: 1em;
+  height: 1em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ========== PRELOADER & SCROLL PROGRESS BAR ========== */
+
+#pre {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  background: var(--deep);
+  display: grid;
+  place-items: center;
+  transition: opacity .6s, visibility .6s;
+}
+#pre.x {
+  opacity: 0;
+  visibility: hidden;
+}
+#pre img {
+  width: 74px;
+  animation: pl 1.2s ease-in-out infinite;
+}
+@keyframes pl {
+  50% {
+    transform: scale(1.12);
+    filter: drop-shadow(0 0 24px #00D8FF);
+  }
+}
+#bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0;
+  background: var(--g);
+  z-index: 200;
+}
+
+/* ========== HEADER / NAVIGATION ========== */
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  transition: .3s;
+}
+header.s {
+  background: rgba(7, 26, 71, .82);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, .18);
+}
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 72px;
+  gap: 14px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  font-weight: 800;
+  letter-spacing: .05em;
+}
+.brand img {
+  height: 40px;
+}
+.brand b {
+  color: var(--cyan);
+}
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.menu a {
+  color: #cfe0ff;
+  font-size: .88rem;
+  font-weight: 500;
+  padding: 8px 13px;
+  border-radius: 99px;
+  transition: .2s;
+}
+.menu a:hover,
+.menu a.on {
+  color: #fff;
+  background: rgba(255, 255, 255, .12);
+}
+.tools {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* ========== BUTTONS ========== */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 26px;
+  border-radius: 99px;
+  font-weight: 600;
+  font-size: .94rem;
+  border: 1.5px solid transparent;
+  cursor: pointer;
+  transition: transform .25s, box-shadow .25s;
+}
+.btn:hover {
+  transform: translateY(-3px);
+}
+.bp {
+  background: var(--g);
+  color: #fff;
+  box-shadow: 0 10px 30px rgba(10, 108, 255, .4);
+}
+.bp:hover {
+  box-shadow: 0 16px 40px rgba(0, 216, 255, .45);
+}
+.bg {
+  border-color: rgba(255, 255, 255, .4);
+  color: #fff;
+  background: rgba(255, 255, 255, .06);
+}
+.sm {
+  padding: 9px 18px;
+  font-size: .84rem;
+}
+.lang {
+  background: rgba(255, 255, 255, .1);
+  border: 1px solid rgba(255, 255, 255, .3);
+  color: #fff;
+  border-radius: 99px;
+  padding: 7px 13px;
+  font-size: .8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.bur {
+  display: none;
+  background: none;
+  border: 0;
+  color: #fff;
+  font-size: 1.7rem;
+  cursor: pointer;
+}
+
+/* ========== HERO SECTION ========== */
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  color: #fff;
+  padding: 120px 0 80px;
+  background: radial-gradient(1000px 600px at 80% 10%, rgba(0, 216, 255, .22), transparent 60%), radial-gradient(700px 500px at 0 100%, rgba(10, 108, 255, .35), transparent 60%), linear-gradient(160deg, #050f2e, #071A47 45%, #0B3FA8);
+  overflow: hidden;
+}
+#net {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.hero .w {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  gap: 50px;
+  align-items: center;
+}
+.pill {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  background: rgba(255, 255, 255, .1);
+  border: 1px solid rgba(255, 255, 255, .22);
+  padding: 7px 16px;
+  border-radius: 99px;
+  font-size: .78rem;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.pill:before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--cyan);
+  box-shadow: 0 0 12px var(--cyan);
+  animation: bl 1.6s infinite;
+}
+@keyframes bl {
+  50% {
+    opacity: .3;
+  }
+}
+h1 {
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  line-height: 1.1;
+  font-weight: 800;
+  margin: 20px 0;
+}
+h1 .rot {
+  display: inline-block;
+  background: linear-gradient(90deg, #38BDF8, #00D8FF);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  min-width: 2ch;
+}
+.lead {
+  font-size: 1.1rem;
+  color: #bcd2f7;
+  max-width: 560px;
+}
+.cta {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin: 32px 0;
+}
+.tag {
+  font-style: italic;
+  font-weight: 500;
+  color: #9fd8ff;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.dash {
+  perspective: 1200px;
+}
+.card3d {
+  background: linear-gradient(160deg, rgba(255, 255, 255, .14), rgba(255, 255, 255, .04));
+  border: 1px solid rgba(255, 255, 255, .22);
+  border-radius: 24px;
+  padding: 22px;
+  backdrop-filter: blur(14px);
+  box-shadow: 0 40px 80px rgba(0, 0, 0, .4);
+  transition: transform .15s;
+  transform-style: preserve-3d;
+}
+.dots {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+.dots i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #ff6b6b;
+}
+.dots i:nth-child(2) {
+  background: #ffd166;
+}
+.dots i:nth-child(3) {
+  background: #06d6a0;
+}
+.kpis {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+.kpi {
+  background: rgba(255, 255, 255, .08);
+  border-radius: 14px;
+  padding: 12px;
+}
+.kpi small {
+  color: #9fc2f5;
+  font-size: .68rem;
+}
+.kpi b {
+  display: block;
+  font-size: 1.25rem;
+}
+.chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 7px;
+  height: 120px;
+  margin: 16px 0;
+}
+.chart i {
+  flex: 1;
+  border-radius: 6px 6px 0 0;
+  background: var(--g);
+  height: var(--h);
+  animation: gr 1.4s ease both;
+  transform-origin: bottom;
+}
+@keyframes gr {
+  from {
+    transform: scaleY(0);
+  }
+}
+.feed {
+  display: grid;
+  gap: 8px;
+  font-size: .78rem;
+}
+.feed div {
+  display: flex;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, .07);
+  padding: 9px 12px;
+  border-radius: 10px;
+}
+.feed span {
+  color: #7de3ff;
+}
+.float {
+  position: absolute;
+  background: #fff;
+  color: var(--navy);
+  padding: 10px 16px;
+  border-radius: 14px;
+  font-size: .78rem;
+  font-weight: 600;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, .3);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  animation: fy 5s ease-in-out infinite;
+}
+.float svg {
+  color: var(--blue);
+}
+.f1 {
+  top: -14px;
+  right: -8px;
+}
+.f2 {
+  bottom: -20px;
+  left: -26px;
+  animation-delay: -2s;
+}
+@keyframes fy {
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+/* ========== TECH MARQUEE (scrolling strip) ========== */
+
+.mq {
+  background: var(--deep);
+  border-top: 1px solid rgba(255, 255, 255, .08);
+  overflow: hidden;
+  padding: 20px 0;
+}
+.mq div {
+  display: flex;
+  gap: 46px;
+  width: max-content;
+  animation: mq 32s linear infinite;
+}
+.mq span {
+  color: #8fb3ea;
+  font-weight: 600;
+  white-space: nowrap;
+  font-size: .95rem;
+}
+.mq span:before {
+  content: "◆ ";
+  color: var(--cyan);
+}
+@keyframes mq {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* ========== GENERIC SECTION LAYOUT ========== */
+
+section {
+  padding: 96px 0;
+  position: relative;
+}
+.alt {
+  background: var(--ice);
+}
+.dk {
+  background: linear-gradient(160deg, #050f2e, #071A47 60%, #0B3FA8);
+  color: #fff;
+}
+.hd {
+  max-width: 700px;
+  margin-bottom: 48px;
+}
+.hd.c {
+  margin-inline: auto;
+  text-align: center;
+}
+.ey {
+  color: var(--blue);
+  font-weight: 700;
+  letter-spacing: .14em;
+  font-size: .78rem;
+  text-transform: uppercase;
+}
+.dk .ey {
+  color: var(--cyan);
+}
+h2 {
+  font-size: clamp(1.8rem, 3.6vw, 2.8rem);
+  line-height: 1.2;
+  margin: 10px 0 14px;
+  font-weight: 800;
+}
+.sub {
+  color: var(--slate);
+}
+.dk .sub {
+  color: #a9c4ee;
+}
+.grid {
+  display: grid;
+  gap: 22px;
+}
+.g2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+.g3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+.g4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+/* ========== CARDS (services, values, industries) ========== */
+
+.card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 30px;
+  position: relative;
+  overflow: hidden;
+  transition: transform .3s, box-shadow .3s;
+}
+.card:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(400px circle at var(--mx, 50%) var(--my, 0), rgba(0, 216, 255, .16), transparent 45%);
+  opacity: 0;
+  transition: .3s;
+}
+.card:hover:before {
+  opacity: 1;
+}
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 24px 50px rgba(11, 31, 77, .14);
+}
+.ic {
+  width: 54px;
+  height: 54px;
+  border-radius: 16px;
+  background: var(--g);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-size: 1.5rem;
+  margin-bottom: 18px;
+  box-shadow: 0 10px 24px rgba(10, 108, 255, .35);
+}
+.card h3 {
+  font-size: 1.12rem;
+  margin-bottom: 8px;
+}
+.card p {
+  color: var(--slate);
+  font-size: .93rem;
+}
+.card .more {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  margin-top: 14px;
+  color: var(--blue);
+  font-weight: 600;
+  font-size: .85rem;
+}
+
+/* ========== ABOUT: FACTS TABLE & STATS ========== */
+
+.facts {
+  display: grid;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  overflow: hidden;
+  background: #fff;
+}
+.facts div {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 15px 22px;
+  border-bottom: 1px solid var(--line);
+  font-size: .92rem;
+}
+.facts div:last-child {
+  border: 0;
+}
+.facts span {
+  color: var(--slate);
+}
+.facts b {
+  text-align: right;
+}
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-top: 44px;
+}
+.stat {
+  text-align: center;
+  padding: 26px 12px;
+  border-radius: 20px;
+  background: var(--deep);
+  color: #fff;
+}
+.stat b {
+  font-size: 2.4rem;
+  font-weight: 800;
+  background: linear-gradient(90deg, #fff, #7de3ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.stat small {
+  display: block;
+  color: #a9c4ee;
+  font-size: .82rem;
+}
+
+/* ========== SOLUTIONS TABS ========== */
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+.tab {
+  padding: 11px 22px;
+  border-radius: 99px;
+  border: 1.5px solid var(--line);
+  background: #fff;
+  font-weight: 600;
+  font-size: .9rem;
+  cursor: pointer;
+  color: var(--slate);
+  transition: .25s;
+}
+.tab.on {
+  background: var(--g);
+  color: #fff;
+  border-color: transparent;
+  box-shadow: 0 10px 24px rgba(10, 108, 255, .3);
+}
+.sol {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 34px;
+  align-items: center;
+}
+.mods {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 22px;
+}
+.mods div {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: .92rem;
+  font-weight: 500;
+}
+.mods svg {
+  color: var(--blue);
+  flex: none;
+  font-size: 1.2rem;
+}
+.screen {
+  background: var(--deep);
+  border-radius: 22px;
+  padding: 20px;
+  color: #fff;
+  box-shadow: 0 30px 60px rgba(11, 31, 77, .3);
+}
+.screen .row {
+  display: flex;
+  justify-content: space-between;
+  padding: 11px 14px;
+  margin-top: 8px;
+  background: rgba(255, 255, 255, .07);
+  border-radius: 12px;
+  font-size: .84rem;
+}
+.screen .row span {
+  color: #7de3ff;
+}
+
+/* ========== ARCHITECTURE DIAGRAM ========== */
+
+.arch {
+  display: grid;
+  grid-template-columns: 1.25fr .75fr;
+  gap: 30px;
+  align-items: start;
+}
+.layer {
+  position: relative;
+  padding: 18px 20px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, .06);
+  border: 1px solid rgba(255, 255, 255, .14);
+}
+.layer h4 {
+  font-size: .74rem;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  margin-bottom: 10px;
+}
+.nodes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+.node {
+  display: inline-flex;
+  gap: 7px;
+  align-items: center;
+  padding: 9px 15px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, .1);
+  border: 1px solid rgba(255, 255, 255, .18);
+  color: #e6f0ff;
+  font-size: .84rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: .25s;
+}
+.node:hover,
+.node.on {
+  background: var(--g);
+  border-color: transparent;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(0, 216, 255, .35);
+}
+.link {
+  height: 30px;
+  position: relative;
+  margin: 0 auto;
+  width: 2px;
+  background: repeating-linear-gradient(var(--cyan) 0 5px, transparent 5px 10px);
+  opacity: .7;
+}
+.link:after {
+  content: "";
+  position: absolute;
+  left: -4px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--cyan);
+  box-shadow: 0 0 14px var(--cyan);
+  animation: pk 1.6s linear infinite;
+}
+@keyframes pk {
+  from {
+    top: -4px;
+  }
+  to {
+    top: 26px;
+  }
+}
+.pane {
+  background: #fff;
+  color: var(--navy);
+  border-radius: 22px;
+  padding: 26px;
+  position: sticky;
+  top: 96px;
+}
+.pane h3 {
+  font-size: 1.15rem;
+}
+.pane p {
+  color: var(--slate);
+  font-size: .92rem;
+  margin: 8px 0 14px;
+}
+pre {
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  background: #071A47;
+  color: #9fe7ff;
+  border-radius: 14px;
+  padding: 14px;
+  font-size: .78rem;
+  overflow: auto;
+  max-height: 200px;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+.pg {
+  display: grid;
+  gap: 10px;
+  margin-top: 14px;
+}
+.pg input,
+.pg select {
+  padding: 10px 12px;
+  border: 1.5px solid var(--line);
+  border-radius: 10px;
+  font: inherit;
+  font-size: .86rem;
+  width: 100%;
+  margin: 0;
+}
+
+/* ========== PROCESS STEPS ========== */
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 18px;
+  position: relative;
+}
+.steps:before {
+  content: "";
+  position: absolute;
+  left: 5%;
+  right: 5%;
+  top: 30px;
+  height: 3px;
+  background: var(--line);
+}
+.steps:after {
+  content: "";
+  position: absolute;
+  left: 5%;
+  top: 30px;
+  height: 3px;
+  width: var(--p, 0%);
+  background: var(--g);
+  transition: width 1.6s ease;
+}
+.step {
+  text-align: center;
+  position: relative;
+}
+.step b {
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  margin: 0 auto 14px;
+  display: grid;
+  place-items: center;
+  background: #fff;
+  border: 3px solid var(--line);
+  font-weight: 800;
+  color: var(--blue);
+  transition: .4s;
+}
+.step.on b {
+  background: var(--g);
+  color: #fff;
+  border-color: transparent;
+  box-shadow: 0 10px 24px rgba(10, 108, 255, .4);
+}
+.step h3 {
+  font-size: 1rem;
+}
+.step p {
+  font-size: .84rem;
+  color: var(--slate);
+}
+
+/* ========== ROADMAP ========== */
+
+.road {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+.rd {
+  padding: 24px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, .07);
+  border: 1px solid rgba(255, 255, 255, .14);
+}
+.rd small {
+  color: var(--cyan);
+  font-weight: 700;
+  letter-spacing: .1em;
+}
+.rd h3 {
+  margin: 6px 0;
+  font-size: 1.05rem;
+}
+.rd p {
+  color: #a9c4ee;
+  font-size: .88rem;
+}
+
+/* ========== INDUSTRIES & FAQ ========== */
+
+.hz {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+  padding: 22px 24px;
+}
+.hz .ic {
+  margin: 0;
+  flex: none;
+}
+.ind {
+  text-align: center;
+  padding: 26px 14px;
+}
+.ind .ic {
+  margin-inline: auto;
+}
+details {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 18px 22px;
+  margin-bottom: 12px;
+}
+summary {
+  cursor: pointer;
+  font-weight: 600;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+summary:after {
+  content: "+";
+  color: var(--blue);
+  font-size: 1.3rem;
+}
+details[open] summary:after {
+  content: "–";
+}
+details p {
+  color: var(--slate);
+  margin-top: 10px;
+  font-size: .93rem;
+}
+
+/* ========== CTA BAND ========== */
+
+.band {
+  background: var(--g);
+  color: #fff;
+  border-radius: 28px;
+  padding: 52px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.band h2 {
+  margin: 0;
+}
+.band .btn {
+  background: #fff;
+  color: var(--blue);
+}
+
+/* ========== CONTACT SECTION & FORMS ========== */
+
+.contact {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  gap: 44px;
+}
+.info a,
+.info div {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  margin: 16px 0;
+  font-weight: 500;
+}
+.info [data-icon] {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  background: #fff;
+  color: var(--blue);
+  display: grid;
+  place-items: center;
+  font-size: 1.2rem;
+}
+iframe {
+  width: 100%;
+  height: 200px;
+  border: 0;
+  border-radius: 18px;
+  margin-top: 10px;
+}
+form {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: 30px;
+  display: grid;
+  gap: 15px;
+  box-shadow: 0 24px 50px rgba(11, 31, 77, .08);
+}
+label {
+  font-size: .82rem;
+  font-weight: 600;
+}
+input,
+select,
+textarea {
+  width: 100%;
+  margin-top: 6px;
+  padding: 13px 15px;
+  border: 1.5px solid var(--line);
+  border-radius: 12px;
+  font: inherit;
+}
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 0;
+  border-color: var(--blue);
+  box-shadow: 0 0 0 4px rgba(10, 108, 255, .12);
+}
+.two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+.st {
+  font-size: .88rem;
+  font-weight: 600;
+  color: var(--blue);
+  min-height: 1.3em;
+}
+
+/* ========== FOOTER ========== */
+
+footer {
+  background: #050f2e;
+  color: #9fb6de;
+  padding: 70px 0 26px;
+  font-size: .9rem;
+}
+.fg {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+  gap: 36px;
+}
+footer h4 {
+  color: #fff;
+  margin-bottom: 14px;
+  font-size: .95rem;
+}
+footer a:not(.brand) {
+  display: block;
+  padding: 4px 0;
+}
+footer a:hover {
+  color: var(--cyan);
+}
+.nl {
+  display: flex!important;
+  gap: 8px;
+  margin-top: 12px;
+  background: none!important;
+  border: 0!important;
+  padding: 0!important;
+  box-shadow: none!important;
+}
+.nl input {
+  margin: 0;
+  background: rgba(255, 255, 255, .08);
+  border-color: rgba(255, 255, 255, .18);
+  color: #fff;
+}
+.copy {
+  border-top: 1px solid rgba(255, 255, 255, .1);
+  margin-top: 44px;
+  padding-top: 22px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: .82rem;
+}
+
+/* ========== DEMO BOOKING MODAL ========== */
+
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  background: rgba(5, 15, 46, .7);
+  backdrop-filter: blur(6px);
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  opacity: 0;
+  visibility: hidden;
+  transition: .3s;
+}
+.modal.o {
+  opacity: 1;
+  visibility: visible;
+}
+.modal form {
+  width: min(520px, 100%);
+  transform: translateY(20px);
+  transition: .3s;
+  max-height: 92vh;
+  overflow: auto;
+}
+.modal.o form {
+  transform: none;
+}
+.mh {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.mh button {
+  background: var(--ice);
+  border: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.1rem;
+}
+
+/* ========== FLOATING BUTTONS & TOAST MESSAGE ========== */
+
+.wa {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 150;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: #25D366;
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-size: 1.7rem;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, .3);
+}
+.wa:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid #25D366;
+  animation: rp 2s infinite;
+}
+@keyframes rp {
+  to {
+    transform: scale(1.7);
+    opacity: 0;
+  }
+}
+.up {
+  position: fixed;
+  right: 26px;
+  bottom: 90px;
+  z-index: 150;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 0;
+  background: var(--navy);
+  color: #fff;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transition: .3s;
+  font-size: 1.2rem;
+  display: grid;
+  place-items: center;
+}
+.up.s {
+  opacity: 1;
+  pointer-events: auto;
+}
+#toast {
+  opacity: 0;
+  pointer-events: none;
+  position: fixed;
+  left: 50%;
+  bottom: 28px;
+  transform: translate(-50%, 120px);
+  background: var(--navy);
+  color: #fff;
+  padding: 14px 24px;
+  border-radius: 14px;
+  z-index: 400;
+  transition: .4s;
+  font-size: .9rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, .3);
+}
+#toast.s {
+  transform: translate(-50%, 0);
+  opacity: 1;
+}
+
+/* ========== SCROLL-REVEAL ANIMATION ========== */
+
+.js .rv {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity .7s var(--d, 0s), transform .7s var(--d, 0s);
+}
+.js .rv.in {
+  opacity: 1;
+  transform: none;
+}
+
+/* ========== RESPONSIVE: tablet & mobile ========== */
+
+@media (max-width: 980px) {
+  .hero .w,
+  .sol,
+  .arch,
+  .contact {
+    grid-template-columns: 1fr;
+  }
+  .g3,
+  .g4,
+  .road {
+    grid-template-columns: 1fr 1fr;
+  }
+  .stats {
+    grid-template-columns: 1fr 1fr;
+  }
+  .steps {
+    grid-template-columns: 1fr 1fr;
+    gap: 26px;
+  }
+  .steps:before,
+  .steps:after {
+    display: none;
+  }
+  .fg {
+    grid-template-columns: 1fr 1fr;
+  }
+  .pane {
+    position: static;
+  }
+  .bur {
+    display: block;
+  }
+  .menu {
+    position: fixed;
+    top: 72px;
+    left: 0;
+    right: 0;
+    background: rgba(7, 26, 71, .97);
+    flex-direction: column;
+    padding: 20px;
+    display: none;
+    align-items: stretch;
+  }
+  .menu.o {
+    display: flex;
+  }
+  .menu a {
+    padding: 13px 16px;
+  }
+  .tools .btn {
+    display: none;
+  }
+  .dash {
+    max-width: 520px;
+    margin: auto;
+  }
+}
+@media (max-width: 600px) {
+  section {
+    padding: 68px 0;
+  }
+  .g2,
+  .g3,
+  .g4,
+  .road,
+  .mods,
+  .two,
+  .fg,
+  .steps {
+    grid-template-columns: 1fr;
+  }
+  .stats {
+    grid-template-columns: 1fr 1fr;
+  }
+  .band {
+    padding: 34px 24px;
+  }
+  .float {
+    display: none;
+  }
+  .hero {
+    padding-top: 104px;
+  }
+}
+.kb {
+  font-size: .74rem;
+}
+
+/* ========== LIVE DEMO (WhatsApp phone mock-up) ========== */
+
+.live {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+.acts {
+  display: grid;
+  gap: 12px;
+}
+.act {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-align: left;
+  padding: 16px 20px;
+  border-radius: 18px;
+  border: 1.5px solid var(--line);
+  background: #fff;
+  cursor: pointer;
+  font: 600 .95rem Poppins;
+  color: var(--navy);
+  transition: .25s;
+}
+.act small {
+  display: block;
+  color: var(--slate);
+  font-weight: 400;
+  font-size: .8rem;
+}
+.act:hover {
+  border-color: var(--blue);
+  transform: translateX(6px);
+  box-shadow: 0 14px 30px rgba(10, 108, 255, .14);
+}
+.act .ic {
+  margin: 0;
+  width: 44px;
+  height: 44px;
+  font-size: 1.2rem;
+  flex: none;
+}
+.lgr {
+  display: flex;
+  gap: 8px;
+  margin: 18px 0;
+  flex-wrap: wrap;
+}
+.lgr button {
+  padding: 8px 16px;
+  border-radius: 99px;
+  border: 1.5px solid var(--line);
+  background: #fff;
+  font: 600 .82rem Poppins;
+  cursor: pointer;
+  color: var(--slate);
+}
+.lgr button.on {
+  background: var(--navy);
+  color: #fff;
+  border-color: var(--navy);
+}
+.phone {
+  max-width: 340px;
+  margin: auto;
+  background: #0b1530;
+  border-radius: 44px;
+  padding: 12px;
+  box-shadow: 0 40px 80px rgba(11, 31, 77, .35), inset 0 0 0 2px #1d2d57;
+}
+.scr {
+  background: #e8eef7;
+  border-radius: 34px;
+  height: 540px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.ph-h {
+  background: var(--deep);
+  color: #fff;
+  padding: 16px 16px 12px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.ph-h img {
+  width: 30px;
+  height: 38px;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 50%;
+  padding: 5px;
+}
+.ph-h b {
+  display: block;
+  font-size: .86rem;
+  line-height: 1.2;
+}
+.ph-h small {
+  color: #9fc2f5;
+  font-size: .7rem;
+}
+.chat {
+  flex: 1;
+  padding: 14px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.bb {
+  max-width: 88%;
+  background: #d9fdd3;
+  color: #111;
+  padding: 10px 12px;
+  border-radius: 14px 14px 4px 14px;
+  font-size: .82rem;
+  align-self: flex-end;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .08);
+  animation: pop .35s;
+}
+.bb small {
+  display: block;
+  text-align: right;
+  color: #5f7a6a;
+  font-size: .66rem;
+  margin-top: 4px;
+}
+.tp {
+  align-self: flex-end;
+  background: #d9fdd3;
+  padding: 12px 16px;
+  border-radius: 14px;
+  display: flex;
+  gap: 4px;
+}
+.tp i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #7aa58a;
+  animation: bl 1s infinite;
+}
+.tp i:nth-child(2) {
+  animation-delay: .2s;
+}
+.tp i:nth-child(3) {
+  animation-delay: .4s;
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(.96);
+  }
+}
+
+/* ========== SECURITY GRID ========== */
+
+.sec6 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+/* ========== PLAN FINDER WIZARD ========== */
+
+.wz {
+  max-width: 900px;
+  margin: auto;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  padding: 38px;
+  box-shadow: 0 30px 70px rgba(11, 31, 77, .1);
+}
+.wz h3 {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+}
+.wz h3 small {
+  color: var(--slate);
+  font-weight: 400;
+  font-size: .8rem;
+}
+.prog {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 26px;
+}
+.prog i {
+  flex: 1;
+  height: 5px;
+  border-radius: 9px;
+  background: var(--line);
+  transition: .4s;
+}
+.prog i.on {
+  background: var(--g);
+}
+.chips {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.chip {
+  padding: 13px 22px;
+  border-radius: 99px;
+  border: 1.5px solid var(--line);
+  background: #fff;
+  font: 500 .92rem Poppins;
+  color: var(--navy);
+  cursor: pointer;
+  transition: .25s;
+}
+.chip:hover {
+  border-color: var(--blue);
+}
+.chip.on {
+  background: var(--g);
+  color: #fff;
+  border-color: transparent;
+  box-shadow: 0 10px 24px rgba(10, 108, 255, .3);
+}
+.rg {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.rg input {
+  accent-color: var(--blue);
+  padding: 0;
+  border: 0;
+  margin: 0;
+}
+.rg b {
+  min-width: 110px;
+  color: var(--blue);
+  font-size: 1.1rem;
+}
+.wnav {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+.wnav .btn[disabled] {
+  opacity: .4;
+  pointer-events: none;
+}
+.btn.bo2 {
+  border-color: var(--line);
+  color: var(--navy);
+  background: #fff;
+}
+.res {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: 30px;
+}
+.res ul {
+  list-style: none;
+  display: grid;
+  gap: 9px;
+  margin: 10px 0 18px;
+}
+.res li {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: .92rem;
+}
+.res li svg {
+  color: var(--blue);
+  font-size: 1.15rem;
+  flex: none;
+}
+.big {
+  background: var(--deep);
+  color: #fff;
+  border-radius: 22px;
+  padding: 26px;
+  text-align: center;
+}
+.big b {
+  font-size: 3.2rem;
+  font-weight: 800;
+  background: linear-gradient(90deg, #fff, #7de3ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  display: block;
+  line-height: 1.1;
+}
+.big small {
+  color: #a9c4ee;
+  font-size: .78rem;
+  display: block;
+  margin-top: 8px;
+}
+.res input {
+  margin: 0 0 10px;
+}
+.tl {
+  display: grid;
+  gap: 8px;
+  margin-top: 6px;
+}
+.tl div {
+  display: flex;
+  gap: 12px;
+  font-size: .86rem;
+  color: var(--slate);
+}
+.tl b {
+  color: var(--blue);
+  min-width: 78px;
+}
+
+/* ========== FOUNDER NOTE ========== */
+
+.fd {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 40px;
+  align-items: center;
+  max-width: 900px;
+  margin: auto;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  padding: 40px;
+  box-shadow: 0 24px 60px rgba(11, 31, 77, .08);
+}
+.fav {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: var(--g);
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-size: 2.2rem;
+  font-weight: 800;
+  box-shadow: 0 14px 30px rgba(10, 108, 255, .35);
+}
+.fd blockquote {
+  font-size: 1.15rem;
+  font-weight: 500;
+  line-height: 1.7;
+}
+.fd cite {
+  display: block;
+  margin-top: 14px;
+  font-style: normal;
+  color: var(--slate);
+  font-size: .9rem;
+}
+.fd cite b {
+  color: var(--navy);
+}
+
+/* ========== ONLINE STATUS CHIP ========== */
+
+.chipst {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  margin-top: 16px;
+  font-size: .8rem;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, .1);
+  color: #d5e6ff;
+}
+.chipst:before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #7a8aa5;
+}
+.chipst.on:before {
+  background: #2ee59d;
+  box-shadow: 0 0 10px #2ee59d;
+  animation: bl 1.6s infinite;
+}
+
+/* ========== QUICK SEARCH (Ctrl + K) ========== */
+
+.cp {
+  position: fixed;
+  inset: 0;
+  z-index: 500;
+  background: rgba(5, 15, 46, .6);
+  backdrop-filter: blur(6px);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 12vh 16px;
+  opacity: 0;
+  visibility: hidden;
+  transition: .25s;
+}
+.cp.o {
+  opacity: 1;
+  visibility: visible;
+}
+.cpb {
+  width: min(560px, 100%);
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 40px 80px rgba(0, 0, 0, .4);
+}
+.cpb input {
+  margin: 0;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  padding: 18px 22px;
+  font-size: 1rem;
+}
+.cpb input:focus {
+  box-shadow: none;
+}
+.cpb ul {
+  list-style: none;
+  max-height: 330px;
+  overflow: auto;
+  padding: 8px;
+}
+.cpb li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: .92rem;
+}
+.cpb li.on,
+.cpb li:hover {
+  background: var(--ice);
+  color: var(--blue);
+}
+.cpb li small {
+  color: var(--slate);
+}
+.cpf {
+  padding: 10px 20px;
+  border-top: 1px solid var(--line);
+  font-size: .74rem;
+  color: var(--slate);
+}
+@media (max-width: 980px) {
+  .live,
+  .res {
+    grid-template-columns: 1fr;
+  }
+  .sec6 {
+    grid-template-columns: 1fr 1fr;
+  }
+  .kb {
+    display: none;
+  }
+  .fd {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .fav {
+    margin: auto;
+  }
+}
+@media (max-width: 600px) {
+  .sec6 {
+    grid-template-columns: 1fr;
+  }
+  .wz {
+    padding: 24px 18px;
+  }
+  .scr {
+    height: 480px;
+  }
+}
+
+/* ========== ACCESSIBILITY: reduced motion ========== */
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none!important;
+    transition: none!important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+  </style>
+</head>
+
+<body>
+
+  <!-- ============ PRELOADER + SCROLL PROGRESS BAR ============ -->
+  <div id="pre"><img data-logo alt="Divanjal Nexsys"></div>
+  <div id="bar"></div>
+
+  <!-- ============ HEADER (menu links are created by js/app.js from NAV in js/config.js) ============ -->
+  <header id="hd">
+    <div class="w nav">
+      <a class="brand" href="#home" aria-label="Home">
+        <img data-logo alt="" width="30" height="40">DIVANJAL <b>NEXSYS</b>
+      </a>
+
+      <nav class="menu" id="menu" aria-label="Main"></nav>
+
+      <div class="tools">
+        <button class="lang kb" id="cpbtn" type="button" aria-label="Quick search">Search · Ctrl K</button>
+        <button class="lang" id="lang" type="button" aria-label="Language">हिंदी</button>
+        <button class="btn bp sm" data-demo data-i="demo">Book a Demo</button>
+        <button class="bur" id="bur" aria-label="Menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ 1. HERO ============ -->
+    <section class="hero" id="home">
+      <canvas id="net" aria-hidden="true"></canvas>
+      <div class="w">
+
+        <!-- Left: headline + buttons. Text with data-i="key" is translated using HI in js/config.js -->
+        <div>
+          <span class="pill" data-i="kick">Made in Jabalpur, built for India</span>
+          <h1>
+            <span data-i="h1a">Technology that powers</span>
+            <span class="rot" id="rot">Schools</span>
+          </h1>
+          <p class="lead" data-i="lead">Hindi-friendly ERP, websites and AI automation. One connected platform that saves time, cuts paperwork and keeps hearts connected.</p>
+
+          <div class="cta">
+            <button class="btn bp" data-demo>
+              <span data-i="demo">Book a Demo</span>
+              <span data-icon="arr"></span>
+            </button>
+            <a class="btn bg" href="#architecture" data-i="seearch">Explore Architecture</a>
+          </div>
+
+          <div class="tag"><span data-icon="inf"></span>Connecting Hearts with Infinite Tech</div>
+          <div id="liveChip" class="chipst"></div>
+        </div>
+
+        <!-- Right: sample dashboard (numbers are only for show) -->
+        <div class="dash" aria-hidden="true">
+          <div style="position:relative">
+            <div class="card3d" id="tilt">
+              <div class="dots"><i></i><i></i><i></i></div>
+
+              <div class="kpis">
+                <div class="kpi"><small>Students</small><b data-c="1240">0</b></div>
+                <div class="kpi"><small>Attendance</small><b><span data-c="96">0</span>%</b></div>
+                <div class="kpi"><small>Fees paid</small><b><span data-c="88">0</span>%</b></div>
+              </div>
+
+              <div class="chart">
+                <i style="--h:40%"></i><i style="--h:62%"></i><i style="--h:48%"></i><i style="--h:80%"></i>
+                <i style="--h:66%"></i><i style="--h:92%"></i><i style="--h:74%"></i>
+              </div>
+
+              <div class="feed">
+                <div>Fee received <span>WhatsApp sent</span></div>
+                <div>Attendance marked <span>Parents notified</span></div>
+                <div>Report card ready <span>Shared</span></div>
+              </div>
+            </div>
+
+            <div class="float f1"><span data-icon="spark"></span>Live sample dashboard</div>
+            <div class="float f2"><span data-icon="globe"></span>Hindi + English</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Scrolling tech strip (items come from SITE.tech) -->
+    <div class="mq" aria-hidden="true"><div id="mq"></div></div>
+
+    <!-- ============ 2. COMPANY OVERVIEW ============ -->
+    <section id="about">
+      <div class="w">
+        <div class="hd rv">
+          <div class="ey" data-i="aboutE">Company overview</div>
+          <h2 data-i="aboutT">A local company with a global standard</h2>
+          <p class="sub" data-i="aboutP">Divanjal Nexsys designs software that feels simple to use and is built to scale. We start with schools and growing businesses, and grow with them.</p>
+        </div>
+
+        <div class="grid g2" style="align-items:start">
+          <div class="grid" id="vals"></div>      <!-- SITE.vals -->
+          <div class="facts rv" id="facts"></div> <!-- SITE.facts -->
+        </div>
+
+        <div class="stats" id="stats"></div>      <!-- SITE.stats -->
+      </div>
+    </section>
+
+    <!-- ============ 3. SERVICES ============ -->
+    <section id="services" class="alt">
+      <div class="w">
+        <div class="hd c rv">
+          <div class="ey" data-i="svE">Services</div>
+          <h2 data-i="svT">Everything your digital journey needs</h2>
+          <p class="sub" data-i="svP">From first website to a full ERP, we cover design, build, launch and support.</p>
+        </div>
+        <div class="grid g3" id="svc"></div>      <!-- SITE.svc -->
+      </div>
+    </section>
+
+    <!-- ============ 4. SOLUTIONS (tabs) ============ -->
+    <section id="solutions">
+      <div class="w">
+        <div class="hd rv">
+          <div class="ey" data-i="soE">Solutions</div>
+          <h2 data-i="soT">Ready-to-deploy platforms</h2>
+        </div>
+        <div class="tabs" id="tabs"></div>
+        <div class="sol rv" id="sol"></div>       <!-- SITE.sol -->
+      </div>
+    </section>
+
+    <!-- ============ 5. LIVE DEMO (WhatsApp phone) ============ -->
+    <section id="live" class="alt">
+      <div class="w">
+        <div class="hd rv">
+          <div class="ey" data-i="liveE">Live demo</div>
+          <h2 data-i="liveT">See it in action</h2>
+          <p class="sub" data-i="liveP">Tap a button and watch a parent get an instant WhatsApp message in Hindi or English. This is a sample school.</p>
+        </div>
+
+        <div class="live">
+          <div class="rv">
+            <div class="acts" id="acts"></div>   <!-- DEMO.actions -->
+            <div class="lgr">
+              <button data-dl="hi" class="on">हिंदी</button>
+              <button data-dl="en">English</button>
+              <button id="rs">Reset chat</button>
+            </div>
+            <p class="sub" style="font-size:.85rem">Sample data only. In your real system these messages go out automatically through the WhatsApp Business API.</p>
+          </div>
+
+          <div class="phone rv">
+            <div class="scr">
+              <div class="ph-h">
+                <img data-logo alt="">
+                <div><b>Divanjal Public School</b><small>Sample · WhatsApp Business</small></div>
+              </div>
+              <div class="chat" id="chat" aria-live="polite"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6. ARCHITECTURE ============ -->
+    <section id="architecture" class="dk">
+      <div class="w">
+        <div class="hd rv">
+          <div class="ey" data-i="arE">Architecture</div>
+          <h2 data-i="arT">Our complete platform architecture</h2>
+          <p class="sub" data-i="arP">Click any component to see what it does and where your API plugs in. The frontend is ready; connect your backend in minutes.</p>
+        </div>
+
+        <div class="arch">
+          <div id="layers"></div>                 <!-- SITE.arch -->
+
+          <!-- Right panel: component details + API test -->
+          <aside class="pane rv">
+            <h3 id="pt"></h3>
+            <p id="pd"></p>
+            <pre id="pc"></pre>
+            <div class="pg">
+              <label>API base URL
+                <input id="base" placeholder="https://api.yourdomain.com">
+              </label>
+              <label>Endpoint
+                <select id="ep"></select>
+              </label>
+              <button class="btn bp sm" id="send" type="button">Send test request</button>
+              <pre id="out">// response appears here</pre>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 7. SECURITY ============ -->
+    <section id="security">
+      <div class="w">
+        <div class="hd c rv">
+          <div class="ey" data-i="seE">Security</div>
+          <h2 data-i="seT">Security and trust, built in</h2>
+          <p class="sub" data-i="seP">Commitments we design every product around.</p>
+        </div>
+        <div class="sec6" id="sec"></div>         <!-- SITE.sec -->
+      </div>
+    </section>
+
+    <!-- ============ 8. PROCESS ============ -->
+    <section id="process" class="alt">
+      <div class="w">
+        <div class="hd c rv">
+          <div class="ey" data-i="prE">Process</div>
+          <h2 data-i="prT">From idea to launch</h2>
+        </div>
+        <div class="steps" id="steps"></div>      <!-- SITE.steps -->
+      </div>
+    </section>
+
+    <!-- ============ 9. PLAN FINDER (wizard) ============ -->
+    <section id="plan">
+      <div class="w">
+        <div class="hd c rv">
+          <div class="ey" data-i="plE">Your plan</div>
+          <h2 data-i="plT">Find your right solution</h2>
+          <p class="sub" data-i="plP">Three quick questions and you get a suggested plan with an estimate of the time you can save.</p>
+        </div>
+        <div class="wz rv" id="wz"></div>         <!-- WIZARD in config.js -->
+      </div>
+    </section>
+
+    <!-- ============ 10. ROADMAP ============ -->
+    <section id="roadmap" class="dk">
+      <div class="w">
+        <div class="hd rv">
+          <div class="ey" data-i="rmE">Roadmap</div>
+          <h2 data-i="rmT">Where we are heading</h2>
+        </div>
+        <div class="road" id="road"></div>        <!-- SITE.road -->
+      </div>
+    </section>
+
+    <!-- ============ 11. INDUSTRIES ============ -->
+    <section id="industries">
+      <div class="w">
+        <div class="hd c rv">
+          <div class="ey" data-i="inE">Industries</div>
+          <h2 data-i="inT">Built for how India works</h2>
+        </div>
+        <div class="grid g4" id="ind"></div>      <!-- SITE.ind -->
+      </div>
+    </section>
+
+    <!-- ============ 12. FOUNDER'S NOTE ============ -->
+    <section id="founder" class="alt">
+      <div class="w">
+        <div class="fd rv">
+          <div class="fav" id="fav"></div>
+          <div>
+            <div class="ey" data-i="fdE">Founder's note</div>
+            <blockquote id="fq"></blockquote>
+            <cite id="fc"></cite>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 13. FAQ ============ -->
+    <section id="faq">
+      <div class="w" style="max-width:820px">
+        <div class="hd c rv">
+          <div class="ey">FAQ</div>
+          <h2 data-i="fqT">Questions, answered</h2>
+        </div>
+        <div id="faqs"></div>                     <!-- SITE.faq -->
+      </div>
+    </section>
+
+    <!-- ============ 14. CALL-TO-ACTION BAND ============ -->
+    <section style="padding:60px 0">
+      <div class="w">
+        <div class="band rv">
+          <div>
+            <h2 data-i="bandT">Be our first pilot school or business</h2>
+            <p style="opacity:.9">Get priority support and special launch pricing.</p>
+          </div>
+          <button class="btn" data-demo><span data-i="demo">Book a Demo</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 15. CONTACT ============ -->
+    <section id="contact" class="alt">
+      <div class="w contact">
+
+        <div class="rv">
+          <div class="ey" data-i="coE">Contact</div>
+          <h2 data-i="coT">Let's build something together</h2>
+          <p class="sub">We will get back to you soon.</p>
+
+          <!-- Contact details come from CONTACT in js/config.js -->
+          <div class="info">
+            <a data-link="tel"><span data-icon="phone"></span><span data-text="phone"></span></a>
+            <a data-link="mail"><span data-icon="mail"></span><span data-text="email"></span></a>
+            <div><span data-icon="pin"></span><span data-text="city"></span></div>
+          </div>
+
+          <iframe loading="lazy" title="Map" src="https://maps.google.com/maps?q=Jabalpur&output=embed"></iframe>
+        </div>
+
+        <!-- Contact form: sent with API.call('contact', ...) -->
+        <form id="cf" class="rv">
+          <div class="two">
+            <label>Name <input name="name" required autocomplete="name"></label>
+            <label>Phone <input name="phone" type="tel" required autocomplete="tel"></label>
+          </div>
+          <label>Email <input name="email" type="email" autocomplete="email"></label>
+          <label>I need <select name="need" id="needSel"></select></label>
+          <label>Message <textarea name="message" rows="4"></textarea></label>
+          <button class="btn bp" type="submit">Send message</button>
+          <div class="st" role="status"></div>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <div class="w">
+      <div class="fg">
+        <div>
+          <a class="brand" href="#home">
+            <img data-logo alt="" width="30" height="40">DIVANJAL <b>NEXSYS</b>
+          </a>
+          <p style="margin-top:14px">
+            Sree Divanjal Nexusystem (OPC) Private Limited<br>
+            <em>Connecting Hearts with Infinite Tech</em>
+          </p>
+        </div>
+
+        <div>
+          <h4>Company</h4>
+          <a href="#about">Overview</a>
+          <a href="#roadmap">Roadmap</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div>
+          <h4>Platform</h4>
+          <a href="#services">Services</a>
+          <a href="#solutions">Solutions</a>
+          <a href="#architecture">Architecture</a>
+        </div>
+
+        <!-- Newsletter: sent with API.call('newsletter', ...) -->
+        <div>
+          <h4>Stay updated</h4>
+          <p>Product news and launch offers.</p>
+          <form class="nl" id="nf">
+            <input type="email" name="email" placeholder="Your email" required aria-label="Email">
+            <button class="btn bp sm">Join</button>
+          </form>
+          <div class="st" id="ns"></div>
+        </div>
+      </div>
+
+      <div class="copy">
+        <span>© <span id="y"></span> Divanjal Nexsys. All rights reserved.</span>
+        <span><span data-text="phone"></span> | <span data-text="email"></span></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ DEMO BOOKING POP-UP ============ -->
+  <div class="modal" id="dm" role="dialog" aria-modal="true" aria-label="Book a demo">
+    <form id="df">
+      <div class="mh">
+        <h3>Book a free demo</h3>
+        <button type="button" id="dx" aria-label="Close">✕</button>
+      </div>
+      <label>Name <input name="name" required></label>
+      <label>Phone <input name="phone" type="tel" required></label>
+      <label>Organisation type
+        <select name="org">
+          <option>School</option>
+          <option>Coaching / Institute</option>
+          <option>Business</option>
+          <option>Other</option>
+        </select>
+      </label>
+      <label>Preferred time <input name="time" type="datetime-local"></label>
+      <button class="btn bp" type="submit">Request demo</button>
+      <div class="st" role="status"></div>
+    </form>
+  </div>
+
+  <!-- ============ FLOATING BUTTONS, QUICK SEARCH, TOAST ============ -->
+  <a class="wa" data-link="wa" data-icon="chat" target="_blank" rel="noopener" aria-label="WhatsApp"></a>
+  <button class="up" id="up" data-icon="up" aria-label="Back to top"></button>
+
+  <div class="cp" id="cp" role="dialog" aria-modal="true" aria-label="Quick search">
+    <div class="cpb">
+      <input id="cpq" placeholder="Search sections or actions..." autocomplete="off" aria-label="Search">
+      <ul id="cpl"></ul>
+      <div class="cpf">Up/Down to move · Enter to select · Esc to close</div>
+    </div>
+  </div>
+
+  <div id="toast" role="status"></div>
+
+  <!-- ============ SCRIPTS: config first, then the engine ============ -->
+  <script>
+/* =========================================================================
+   DIVANJAL NEXSYS: CONFIG  (EDIT THIS FILE to change content)
+   -------------------------------------------------------------------------
+   1. CONTACT   phone, email, city, WhatsApp number
+   2. API       backend settings (add your API link here)
+   3. SITE      all website text: services, solutions, architecture, FAQ...
+   4. HI        Hindi translations for headings marked with data-i="key"
+   5. DEMO      WhatsApp live-demo messages and buttons
+   6. WIZARD    "Find your plan" questions and estimate formula
+   7. NAV / SEARCH_SECTIONS  menu links and Ctrl+K search list
+   You do not need to touch js/app.js for normal content edits.
+   ========================================================================= */
+
+
+/* =========================================================================
+   1) CONTACT: used everywhere on the page (header, footer, WhatsApp...)
+   ========================================================================= */
+const CONTACT = {
+  phone: '+91 88154166184',         // shown on the page
+  phoneLink: '+918815416184',       // used for tel: link (no spaces)
+  whatsapp: '918815416184',         // country code + number, no "+" or spaces
+  email: 'hello@divanjalnexsys.com',
+  city: 'MDGR, Chhattisgarh, India',
+};
+
+
+/* =========================================================================
+   2) API: connect your backend here
+   -------------------------------------------------------------------------
+   - base : your server link, for example 'https://api.yourdomain.com'
+            Leave '' (empty) to stay in DEMO MODE (fake success replies).
+   - key  : optional token, sent as "Authorization: Bearer <key>"
+   - endpoints : the path for each form / feature
+   Every form calls:  API.call('contact', 'POST', data)
+   ========================================================================= */
+const API = {
+  base: '',
+  key: '',
+  endpoints: {
+    contact: '/contact',          // contact form
+    plan: '/plan-request',        // "Find your plan" wizard
+    demo: '/demo-request',        // "Book a demo" pop-up
+    newsletter: '/newsletter',    // footer email box
+    health: '/health',            // used by the architecture test panel
+    students: '/students',
+    fees: '/fees',
+    login: '/auth/login',
+  },
+
+  /** Sends a request. Returns the JSON reply. Throws an Error if the server fails. */
+  async call(endpointName, method = 'POST', body) {
+    // Demo mode: no backend yet, so pretend it worked.
+    if (!API.base) {
+      await new Promise((resolve) => setTimeout(resolve, 700));
+      return {
+        ok: true,
+        mock: true,
+        method,
+        endpoint: API.endpoints[endpointName] || endpointName,
+        received: body || null,
+        note: 'Mock response. Set API.base to go live.',
+      };
+    }
+
+    const headers = { 'Content-Type': 'application/json' };
+    if (API.key) headers.Authorization = 'Bearer ' + API.key;
+
+    const response = await fetch(API.base + (API.endpoints[endpointName] || endpointName), {
+      method,
+      headers,
+      body: method === 'GET' ? undefined : JSON.stringify(body),
+    });
+    if (!response.ok) throw new Error(response.status);
+    return response.json().catch(() => ({ ok: true }));
+  },
+};
+
+
+/* =========================================================================
+   3) SITE: all website content
+   Text that has {en:'...', hi:'...'} is shown in the chosen language.
+   Text that is a plain string is shown the same in both languages.
+   Icon names you can use: school globe cog bot phone cloud users shield zap db
+   mail pin check arr chat up spark inf bell rupee book lock file eye
+   ========================================================================= */
+const SITE = {
+
+  /* ---- Founder's note (name, role and quote) ---- */
+  founder: {
+    name: 'Your Name',
+    role: 'Founder & Director',
+    quote: {
+      en: "We started Divanjal Nexsys to make good technology feel simple and warm: built in Hindi, for the people who run India's schools and businesses.",
+      hi: 'हमने दिवांजल नेक्ससिस इसलिए शुरू किया ताकि अच्छी तकनीक सरल और अपनी लगे: हिंदी में, भारत के स्कूल और बिज़नेस चलाने वालों के लिए।',
+    },
+  },
+
+  /* ---- Team hours (Indian time) for the green "online now" chip ----
+     days: 0 = Sunday, 1 = Monday ... 6 = Saturday.  from/to = 24-hour clock */
+  hours: { days: [1, 2, 3, 4, 5, 6], from: 10, to: 19 },
+
+  /* ---- Words that rotate in the hero headline ---- */
+  rotatingWords: { en: ['Schools', 'Coaching', 'Businesses', 'Tomorrow'], hi: ['स्कूलों', 'कोचिंग', 'बिज़नेस', 'कल'] },
+
+  /* ---- Scrolling strip under the hero ---- */
+  tech: ['React / HTML5', 'Node.js', '.NET API', 'Python & AI', 'PostgreSQL', 'WhatsApp Business', 'UPI Payments', 'Cloud & CDN', 'REST APIs', 'Hindi + English'],
+
+  /* ---- Company facts table (About section) ---- */
+  facts: [
+    ['Brand', 'Divanjal Nexsys'],
+    ['Legal name', 'Sree Divanjal Nexusystem (OPC) Private Limited'],
+    ['Headquarters', 'MDGR, Chhattisgarh'],
+    ['Focus', 'Education & business software'],
+    ['Languages', 'Hindi + English'],
+    ['Tagline', 'Connecting Hearts with Infinite Tech'],
+  ],
+
+  /* ---- Company values (About section): [icon, title, text] ---- */
+  values: [
+    ['users',  { en: 'People first', hi: 'लोग पहले' },
+               { en: 'Software should feel human, simple and in your language.', hi: 'सॉफ्टवेयर इंसानी, सरल और आपकी भाषा में हो।' }],
+    ['shield', { en: 'Trust & security', hi: 'भरोसा और सुरक्षा' },
+               { en: 'Your data is handled with care and clear access control.', hi: 'आपका डेटा सावधानी और साफ़ एक्सेस कंट्रोल के साथ।' }],
+    ['zap',    { en: 'Fast delivery', hi: 'तेज़ डिलीवरी' },
+               { en: 'Small releases, quick feedback and steady improvement.', hi: 'छोटे रिलीज़, तेज़ फीडबैक और लगातार सुधार।' }],
+  ],
+
+  /* ---- Number boxes: [number, suffix, label]. Use only real numbers. ---- */
+  stats: [
+    [3, '+', 'Solution lines'],
+    [6, '', 'Core services'],
+    [2, '', 'Languages'],
+    [24, '/7', 'Support-ready'],
+  ],
+
+  /* ---- Services (6 cards): [icon, title, text] ---- */
+  services: [
+    ['school', { en: 'School & Coaching ERP', hi: 'स्कूल और कोचिंग ERP' },
+               { en: 'Admissions, fees, attendance, exams, report cards and parent messaging.', hi: 'एडमिशन, फीस, अटेंडेंस, परीक्षा, रिपोर्ट कार्ड और पैरेंट मैसेज।' }],
+    ['globe',  { en: 'Websites & Google Presence', hi: 'वेबसाइट और गूगल प्रेज़ेंस' },
+               { en: 'Fast, SEO-ready websites, Maps setup and enquiry funnels.', hi: 'तेज़, SEO-तैयार वेबसाइट, मैप सेटअप और इन्क्वायरी।' }],
+    ['cog',    { en: 'Custom Software', hi: 'कस्टम सॉफ्टवेयर' },
+               { en: 'Billing, inventory, CRM and tools shaped around your workflow.', hi: 'बिलिंग, इन्वेंटरी, CRM, आपके काम के हिसाब से।' }],
+    ['bot',    { en: 'AI & Automation', hi: 'AI और ऑटोमेशन' },
+               { en: 'Smart assistants, auto-replies and report automation.', hi: 'स्मार्ट असिस्टेंट, ऑटो-रिप्लाई और रिपोर्ट ऑटोमेशन।' }],
+    ['phone',  { en: 'Mobile Apps', hi: 'मोबाइल ऐप' },
+               { en: 'Parent, staff and customer apps for Android and iOS.', hi: 'पैरेंट, स्टाफ और ग्राहक ऐप, Android और iOS पर।' }],
+    ['cloud',  { en: 'Cloud & Support', hi: 'क्लाउड और सपोर्ट' },
+               { en: 'Hosting, backups, monitoring and on-site training.', hi: 'होस्टिंग, बैकअप, मॉनिटरिंग और ऑन-साइट ट्रेनिंग।' }],
+  ],
+
+  /* ---- Solutions (tabs): title, description, modules (ticks) and sample rows ---- */
+  solutions: [
+    {
+      title: 'School & Coaching ERP',
+      description: 'One system for the whole institute, with WhatsApp alerts for parents.',
+      modules: ['Admissions & enquiries', 'Fees & receipts', 'Attendance', 'Exams & report cards', 'Timetable', 'Parent messaging', 'Staff & payroll', 'Reports & analytics'],
+      rows: [['Admission form received', 'New'], ['Fee reminder sent', 'WhatsApp'], ['Result published', 'Parents']],
+    },
+    {
+      title: 'Business Suite',
+      description: 'Billing, stock and customers in one simple dashboard.',
+      modules: ['Invoicing & GST', 'Inventory', 'Customer CRM', 'Purchase & vendors', 'Payments (UPI)', 'Staff access roles', 'Sales reports', 'Mobile view'],
+      rows: [['Invoice #1042 paid', 'UPI'], ['Low stock alert', 'Item 18'], ['New customer added', 'CRM']],
+    },
+    {
+      title: 'Web Presence',
+      description: 'A fast website and Google profile that brings real enquiries.',
+      modules: ['Custom design', 'Mobile-first', 'SEO basics', 'Google Maps setup', 'Enquiry forms', 'WhatsApp button', 'Hindi + English', 'Analytics'],
+      rows: [['New enquiry', 'Website'], ['Google review', '5 stars'], ['Call click', 'Mobile']],
+    },
+  ],
+
+  /* ---- Architecture diagram: [layer name, [[component, description, API route], ...]] ---- */
+  architecture: [
+    ['Experience layer', [
+      ['Web App', 'Responsive React/HTML frontend for admins, staff and parents.', 'GET /'],
+      ['Mobile App', 'Android and iOS apps for parents and teachers.', 'GET /app/config'],
+      ['WhatsApp', 'Alerts and conversational flows for parents and customers.', 'POST /whatsapp/send'],
+    ]],
+    ['Edge & Security', [
+      ['CDN', 'Global caching for fast page loads.', 'GET /assets/*'],
+      ['Auth', 'Login, roles and sessions (JWT / OAuth).', 'POST /auth/login'],
+      ['API Gateway', 'One secure entry point with rate limiting.', 'GET /health'],
+    ]],
+    ['Core services', [
+      ['Student Service', 'Students, classes and admissions.', 'GET /students'],
+      ['Fees Service', 'Invoices, receipts and dues.', 'POST /fees'],
+      ['Messaging', 'SMS, email and WhatsApp queue.', 'POST /notify'],
+      ['Reports', 'Dashboards and exports.', 'GET /reports'],
+      ['AI Assistant', 'Summaries, auto-replies and insights.', 'POST /ai/ask'],
+    ]],
+    ['Data layer', [
+      ['Database', 'Primary relational data store.', 'SQL'],
+      ['Cache', 'Fast reads and sessions.', 'Redis'],
+      ['File Storage', 'Documents, photos and report PDFs.', 'S3-compatible'],
+    ]],
+    ['Integrations', [
+      ['UPI / Payments', 'Collect fees and payments online.', 'POST /pay'],
+      ['SMS / Email', 'Transactional messages.', 'POST /notify'],
+      ['Analytics', 'Usage and growth insights.', 'GET /analytics'],
+    ]],
+  ],
+
+  /* ---- Security promises: only keep what you can really deliver ---- */
+  security: [
+    ['lock',   { en: 'Role-based access', hi: 'भूमिका-आधारित एक्सेस' },
+               { en: 'Admins, teachers, staff and parents see only what they should.', hi: 'एडमिन, टीचर, स्टाफ और पैरेंट सिर्फ़ वही देखें जो उन्हें दिखना चाहिए।' }],
+    ['shield', { en: 'Encrypted connections', hi: 'एन्क्रिप्टेड कनेक्शन' },
+               { en: 'All traffic runs over HTTPS with secure sessions.', hi: 'सारा ट्रैफ़िक HTTPS और सुरक्षित सेशन पर।' }],
+    ['db',     { en: 'Regular backups', hi: 'नियमित बैकअप' },
+               { en: 'Automatic backups so your records are never lost.', hi: 'ऑटोमैटिक बैकअप ताकि आपका रिकॉर्ड कभी न खोए।' }],
+    ['users',  { en: 'Your data stays yours', hi: 'आपका डेटा आपका' },
+               { en: 'We never sell your data. You can export it anytime.', hi: 'हम आपका डेटा कभी नहीं बेचते। जब चाहें एक्सपोर्ट करें।' }],
+    ['file',   { en: 'Activity logs', hi: 'एक्टिविटी लॉग' },
+               { en: 'Know who changed what and when, with a clear audit trail.', hi: 'किसने क्या और कब बदला, साफ़ ऑडिट ट्रेल के साथ।' }],
+    ['eye',    { en: 'Privacy-first design', hi: 'प्राइवेसी-पहले डिज़ाइन' },
+               { en: "Built around the principles of India's data protection law.", hi: 'भारत के डेटा सुरक्षा कानून के सिद्धांतों के हिसाब से बना।' }],
+  ],
+
+  /* ---- Process steps: [title, text] ---- */
+  steps: [
+    ['Discover', 'Understand your daily work.'],
+    ['Design', 'Simple plan, clear quote.'],
+    ['Build', 'Agile sprints with demos.'],
+    ['Launch', 'Training and go-live.'],
+    ['Support', 'Updates and care.'],
+  ],
+
+  /* ---- Roadmap: [phase, title, text] ---- */
+  roadmap: [
+    ['Phase 1', 'School ERP + WhatsApp', 'Admissions, fees and attendance for schools.'],
+    ['Phase 2', 'Parent App + Payments', 'Mobile app and online fee collection.'],
+    ['Phase 3', 'AI Assistants', 'Smart reports and automated replies.'],
+    ['Phase 4', 'Multi-industry Suite', 'Clinics, retail and local businesses.'],
+  ],
+
+  /* ---- Industries: [icon, name] ---- */
+  industries: [
+    ['school', 'Schools'],
+    ['users', 'Coaching'],
+    ['shield', 'Clinics'],
+    ['db', 'Retail'],
+    ['zap', 'Startups'],
+    ['globe', 'Local business'],
+  ],
+
+  /* ---- FAQ: [question, answer] ---- */
+  faq: [
+    ['Can I connect my own backend?', 'Yes. This site is frontend-only. Set API.base and the endpoints at the top of js/config.js and every form starts sending real requests.'],
+    ['Is the software available in Hindi?', 'Yes. Interfaces and support are available in Hindi and English.'],
+    ['How long does a website take?', 'A simple website can go live in days. ERP projects are delivered in phases with demos.'],
+    ['Do you provide training and support?', 'Yes. We train your staff and provide ongoing support after launch.'],
+  ],
+};
+
+
+/* =========================================================================
+   4) HI: Hindi text for every element that has data-i="key" in index.html
+   Missing keys simply stay in English.
+   ========================================================================= */
+const HI = {
+  demo: 'डेमो बुक करें',
+  kick: 'जबलपुर में बना, भारत के लिए',
+  h1a: 'तकनीक जो चलाती है',
+  lead: 'हिंदी-फ्रेंडली ERP, वेबसाइट और AI ऑटोमेशन। एक जुड़ा हुआ प्लेटफ़ॉर्म जो समय बचाता है और दिलों को जोड़े रखता है।',
+  seearch: 'आर्किटेक्चर देखें',
+  aboutE: 'कंपनी परिचय',
+  aboutT: 'लोकल कंपनी, ग्लोबल स्टैंडर्ड',
+  aboutP: 'दिवांजल नेक्ससिस ऐसा सॉफ्टवेयर बनाता है जो इस्तेमाल में सरल और बढ़ने के लिए तैयार हो।',
+  svE: 'सेवाएँ',
+  svT: 'आपकी डिजिटल यात्रा की हर ज़रूरत',
+  svP: 'पहली वेबसाइट से पूरे ERP तक, डिज़ाइन, बिल्ड, लॉन्च और सपोर्ट।',
+  soE: 'समाधान',
+  soT: 'तुरंत लगने वाले प्लेटफ़ॉर्म',
+  liveE: 'लाइव डेमो',
+  liveT: 'देखिए, यह कैसे काम करता है',
+  liveP: 'एक बटन दबाइए और देखिए पैरेंट को तुरंत WhatsApp संदेश कैसे मिलता है। यह एक सैंपल स्कूल है।',
+  arE: 'आर्किटेक्चर',
+  arT: 'हमारा पूरा प्लेटफ़ॉर्म आर्किटेक्चर',
+  arP: 'किसी भी हिस्से पर क्लिक करें और देखें कि वह क्या करता है और आपका API कहाँ जुड़ेगा।',
+  seE: 'सुरक्षा',
+  seT: 'सुरक्षा और भरोसा, शुरू से',
+  seP: 'वे वादे जिनके आधार पर हम हर प्रोडक्ट डिज़ाइन करते हैं।',
+  prE: 'प्रक्रिया',
+  prT: 'आइडिया से लॉन्च तक',
+  plE: 'आपका प्लान',
+  plT: 'अपना सही समाधान खोजें',
+  plP: 'तीन छोटे सवाल, और आपको मिलेगा सुझाया हुआ प्लान और समय की बचत का अंदाज़ा।',
+  rmE: 'रोडमैप',
+  rmT: 'हम किस ओर बढ़ रहे हैं',
+  inE: 'उद्योग',
+  inT: 'भारत के काम करने के तरीके के लिए बना',
+  fdE: 'संस्थापक का संदेश',
+  fqT: 'सवाल और जवाब',
+  bandT: 'हमारे पहले पायलट स्कूल या बिज़नेस बनें',
+  coE: 'संपर्क',
+  coT: 'आइए मिलकर कुछ बनाएँ',
+};
+
+
+/* =========================================================================
+   5) DEMO: the WhatsApp live-demo (sample school)
+   ========================================================================= */
+const DEMO = {
+  startLanguage: 'hi',                       // 'hi' or 'en'
+  autoPlay: ['att', 'fee', 'res'],           // messages shown automatically when the section appears
+
+  /* Message text for each button key (att, fee, rem, res) */
+  messages: {
+    att: {
+      en: 'Namaste! Aarav was marked Present today at 9:02 AM. - Divanjal Public School',
+      hi: 'नमस्ते! आरव आज सुबह 9:02 बजे उपस्थित दर्ज हुआ। - दिवांजल पब्लिक स्कूल',
+    },
+    fee: {
+      en: 'Fee received: Rs 4,500 for Term 2. Receipt #R-1042 attached. Thank you!',
+      hi: 'फीस प्राप्त: ₹4,500 (टर्म 2)। रसीद #R-1042 संलग्न। धन्यवाद!',
+    },
+    rem: {
+      en: 'Reminder: Term 2 fee of Rs 4,500 is due soon. Pay securely with the UPI link below.',
+      hi: 'याद दिलाना: टर्म 2 की फीस ₹4,500 जल्द देय है। नीचे UPI लिंक से सुरक्षित भुगतान करें।',
+    },
+    res: {
+      en: 'Term 1 report card is ready. Aarav scored 87%. Tap to view the full report.',
+      hi: 'टर्म 1 का रिपोर्ट कार्ड तैयार है। आरव ने 87% अंक पाए। पूरा रिपोर्ट देखने के लिए टैप करें।',
+    },
+  },
+
+  /* Buttons on the left: [message key, icon, title, small text] */
+  actions: [
+    ['att', 'check', { en: 'Mark attendance', hi: 'अटेंडेंस लगाएँ' },     { en: 'Parent is notified instantly', hi: 'पैरेंट को तुरंत संदेश' }],
+    ['fee', 'rupee', { en: 'Collect a fee', hi: 'फीस जमा करें' },         { en: 'Receipt sent automatically', hi: 'रसीद अपने-आप भेजी जाती है' }],
+    ['rem', 'bell',  { en: 'Send fee reminder', hi: 'फीस रिमाइंडर भेजें' }, { en: 'UPI payment link included', hi: 'UPI पेमेंट लिंक के साथ' }],
+    ['res', 'book',  { en: 'Publish report card', hi: 'रिपोर्ट कार्ड प्रकाशित करें' }, { en: 'Parents see results at once', hi: 'पैरेंट को तुरंत नतीजा' }],
+  ],
+};
+
+
+/* =========================================================================
+   6) WIZARD: "Find your right solution"
+   The saving is an ESTIMATE:  hours/week x weeksPerMonth x percent
+   where percent = basePercent + perNeedPercent x (number of needs), max maxPercent.
+   Change these numbers to match your real experience.
+   ========================================================================= */
+const WIZARD = {
+  types: ['School', 'Coaching / Institute', 'Business', 'Clinic / Other'],
+
+  /* [short label shown on the chip, module name shown in the plan] */
+  needs: [
+    ['Fees & billing', 'Fees & billing module'],
+    ['Attendance', 'Attendance & timetable'],
+    ['Parent / customer messaging', 'WhatsApp & SMS messaging'],
+    ['Website & Google', 'Website + Google Maps setup'],
+    ['Reports & analytics', 'Reports & analytics dashboard'],
+    ['Mobile app', 'Parent / staff mobile app'],
+    ['AI help', 'AI assistant & automation'],
+  ],
+
+  defaultHours: 10,   // starting value of the slider
+  minHours: 2,
+  maxHours: 60,
+
+  basePercent: 20,    // % of admin work automated even with 1 need
+  perNeedPercent: 8,  // extra % for each need selected
+  maxPercent: 70,
+  weeksPerMonth: 4.3,
+
+  baseWeeks: 2,       // timeline: weeks to pilot = baseWeeks + needs x weeksPerNeed
+  weeksPerNeed: 1.5,
+};
+
+
+/* =========================================================================
+   7) NAV and SEARCH_SECTIONS
+   [section id, English name, Hindi name]
+   ========================================================================= */
+const NAV = [
+  ['about', 'Overview', 'परिचय'],
+  ['services', 'Services', 'सेवाएँ'],
+  ['live', 'Live Demo', 'लाइव डेमो'],
+  ['architecture', 'Architecture', 'आर्किटेक्चर'],
+  ['plan', 'Find Plan', 'प्लान'],
+  ['contact', 'Contact', 'संपर्क'],
+];
+
+const SEARCH_SECTIONS = [
+  ['about', 'Company overview', 'कंपनी परिचय'],
+  ['services', 'Services', 'सेवाएँ'],
+  ['solutions', 'Solutions', 'समाधान'],
+  ['live', 'Live demo', 'लाइव डेमो'],
+  ['architecture', 'Architecture', 'आर्किटेक्चर'],
+  ['security', 'Security and trust', 'सुरक्षा'],
+  ['process', 'Process', 'प्रक्रिया'],
+  ['plan', 'Find your plan', 'अपना प्लान'],
+  ['roadmap', 'Roadmap', 'रोडमैप'],
+  ['industries', 'Industries', 'उद्योग'],
+  ['faq', 'FAQ', 'FAQ'],
+  ['contact', 'Contact', 'संपर्क'],
+];
+
+  </script>
+  <script>
+/* =========================================================================
+   DIVANJAL NEXSYS: APP ENGINE
+   -------------------------------------------------------------------------
+   Normal content edits are done in js/config.js. Edit this file only to
+   change how the page behaves.
+
+   TABLE OF CONTENTS
+    1. Helpers (shortcuts, icons, toast, WhatsApp link)
+    2. Page rendering (builds sections from js/config.js)
+    3. Language switch (English / Hindi)
+    4. Scroll reveal, counters and scroll effects
+    5. Architecture diagram + API test panel
+    6. Forms (contact, demo, newsletter)
+    7. Live demo (WhatsApp chat)
+    8. Plan finder wizard
+    9. Quick search (Ctrl + K)
+   10. Hero effects (rotating word, 3D tilt, network canvas, online status)
+   11. Start-up
+   ========================================================================= */
+
+
+/* =========================================================================
+   1. HELPERS
+   ========================================================================= */
+const $ = (selector) => document.querySelector(selector);
+const $$ = (selector) => [...document.querySelectorAll(selector)];
+
+let lang = 'en';   // current language: 'en' or 'hi'
+
+/** Returns text for the current language. Accepts a string or {en, hi}. */
+const L = (value) => (typeof value === 'string' ? value : value[lang] || value.en);
+
+/** Builds a WhatsApp link, optionally with a ready-made message. */
+const waLink = (text = '') =>
+  `https://wa.me/${CONTACT.whatsapp}` + (text ? `?text=${encodeURIComponent(text)}` : '');
+
+/** Small message that slides up from the bottom. */
+function toast(message) {
+  const el = $('#toast');
+  el.textContent = message;
+  el.classList.add('s');
+  setTimeout(() => el.classList.remove('s'), 3200);
+}
+
+/* Icons: simple line icons (24x24). Add your own by adding a name + SVG path. */
+const ICONS = {
+  school: '<path d="M3 9l9-5 9 5-9 5-9-5zM7 12v4c0 1.5 2.2 3 5 3s5-1.5 5-3v-4"/>',
+  globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>',
+  cog: '<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/>',
+  bot: '<rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01M9 16h6"/>',
+  phone: '<rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/>',
+  cloud: '<path d="M7 18a4 4 0 010-8 5 5 0 019.5-1A4.5 4.5 0 0117 18z"/>',
+  users: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6M17 4.5a3.5 3.5 0 010 7M21.5 20c0-2.6-1.6-4.6-4-5.5"/>',
+  shield: '<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/>',
+  zap: '<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',
+  db: '<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/>',
+  mail: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',
+  pin: '<path d="M12 21s7-6 7-11a7 7 0 10-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/>',
+  check: '<circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/>',
+  arr: '<path d="M5 12h14M13 6l6 6-6 6"/>',
+  chat: '<path d="M21 12a8 8 0 01-11.5 7.2L3 21l1.8-6A8 8 0 1121 12z"/>',
+  up: '<path d="M12 19V5M5 12l7-7 7 7"/>',
+  spark: '<path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>',
+  inf: '<path d="M12 12c-2-3-4-4-6-4a4 4 0 000 8c2 0 4-1 6-4s4-4 6-4a4 4 0 010 8c-2 0-4-1-6-4z"/>',
+  bell: '<path d="M6 8a6 6 0 0112 0c0 7 3 8 3 8H3s3-1 3-8M10 20a2 2 0 004 0"/>',
+  rupee: '<path d="M7 5h10M7 9h10M7 5c5 0 7 2 5 5s-5 3-5 3l7 6"/>',
+  book: '<path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2zM4 19a2 2 0 012-2h13"/>',
+  lock: '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/>',
+  file: '<path d="M6 3h9l4 4v14H6zM14 3v5h5"/>',
+  eye: '<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+};
+
+/** Returns an inline SVG icon. */
+const icon = (name) =>
+  `<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${ICONS[name] || ''}</svg>`;
+
+/** Fills every <span data-icon="name"> with its icon. */
+function fillIcons() {
+  $$('[data-icon]').forEach((el) => { el.innerHTML = icon(el.dataset.icon); });
+}
+
+/** Fills phone / email / city / WhatsApp links from CONTACT in config.js. */
+function applyContact() {
+  $$('[data-text]').forEach((el) => { el.textContent = CONTACT[el.dataset.text]; });
+  $$('[data-link]').forEach((el) => {
+    const type = el.dataset.link;
+    if (type === 'tel') el.href = 'tel:' + CONTACT.phoneLink;
+    if (type === 'mail') el.href = 'mailto:' + CONTACT.email;
+    if (type === 'wa') el.href = waLink('Hello Divanjal Nexsys');
+  });
+}
+
+
+/* =========================================================================
+   2. PAGE RENDERING
+   Each function below builds one section using the data in js/config.js.
+   ========================================================================= */
+let currentSolution = 0;   // which Solutions tab is open
+
+function renderNav() {
+  $('#menu').innerHTML = NAV
+    .map(([id, en, hi]) => `<a href="#${id}">${lang === 'hi' ? hi : en}</a>`)
+    .join('');
+}
+
+function renderTechStrip() {
+  // The list is doubled so the scrolling strip loops without a gap.
+  $('#mq').innerHTML = [...SITE.tech, ...SITE.tech].map((t) => `<span>${t}</span>`).join('');
+}
+
+function renderValues() {
+  $('#vals').innerHTML = SITE.values.map(([ic, title, text], i) => `
+    <div class="card hz rv" style="--d:${i * 0.1}s">
+      <div class="ic">${icon(ic)}</div>
+      <div><h3>${L(title)}</h3><p>${L(text)}</p></div>
+    </div>`).join('');
+}
+
+function renderFacts() {
+  $('#facts').innerHTML = SITE.facts
+    .map(([label, value]) => `<div><span>${label}</span><b>${value}</b></div>`)
+    .join('');
+}
+
+function renderStats() {
+  $('#stats').innerHTML = SITE.stats.map(([number, suffix, label]) => `
+    <div class="stat rv">
+      <b><span data-c="${number}">0</span>${suffix}</b>
+      <small>${label}</small>
+    </div>`).join('');
+}
+
+function renderServices() {
+  $('#svc').innerHTML = SITE.services.map(([ic, title, text], i) => `
+    <article class="card rv" style="--d:${i * 0.08}s">
+      <div class="ic">${icon(ic)}</div>
+      <h3>${L(title)}</h3>
+      <p>${L(text)}</p>
+      <a class="more" href="#contact">Learn more ${icon('arr')}</a>
+    </article>`).join('');
+}
+
+function renderSolutions() {
+  $('#tabs').innerHTML = SITE.solutions
+    .map((s, i) => `<button class="tab ${i === currentSolution ? 'on' : ''}" data-t="${i}">${s.title}</button>`)
+    .join('');
+
+  const s = SITE.solutions[currentSolution];
+  $('#sol').innerHTML = `
+    <div>
+      <h3 style="font-size:1.6rem">${s.title}</h3>
+      <p class="sub" style="margin-top:8px">${s.description}</p>
+      <div class="mods">${s.modules.map((m) => `<div>${icon('check')}${m}</div>`).join('')}</div>
+      <button class="btn bp" style="margin-top:26px" data-demo>Request demo ${icon('arr')}</button>
+    </div>
+    <div class="screen">
+      <div class="dots"><i></i><i></i><i></i></div>
+      <b>${s.title}</b>
+      ${s.rows.map(([text, tag]) => `<div class="row">${text}<span>${tag}</span></div>`).join('')}
+      <div class="chart" style="margin-bottom:0">
+        <i style="--h:50%"></i><i style="--h:70%"></i><i style="--h:55%"></i><i style="--h:90%"></i><i style="--h:68%"></i>
+      </div>
+    </div>`;
+}
+
+/** Click on a Solutions tab: show that solution. */
+function initSolutionTabs() {
+  document.addEventListener('click', (e) => {
+    const tab = e.target.closest('.tab');
+    if (!tab) return;
+    currentSolution = +tab.dataset.t;
+    renderSolutions();
+  });
+}
+
+function renderSecurity() {
+  $('#sec').innerHTML = SITE.security.map(([ic, title, text], i) => `
+    <div class="card rv" style="--d:${i * 0.07}s">
+      <div class="ic">${icon(ic)}</div>
+      <h3>${L(title)}</h3>
+      <p>${L(text)}</p>
+    </div>`).join('');
+}
+
+function renderProcess() {
+  $('#steps').innerHTML = SITE.steps.map(([title, text], i) => `
+    <div class="step"><b>${i + 1}</b><h3>${title}</h3><p>${text}</p></div>`).join('');
+}
+
+function renderRoadmap() {
+  $('#road').innerHTML = SITE.roadmap.map(([phase, title, text], i) => `
+    <div class="rd rv" style="--d:${i * 0.1}s">
+      <small>${phase.toUpperCase()}</small><h3>${title}</h3><p>${text}</p>
+    </div>`).join('');
+}
+
+function renderIndustries() {
+  $('#ind').innerHTML = SITE.industries.map(([ic, name], i) => `
+    <div class="card ind rv" style="--d:${i * 0.06}s">
+      <div class="ic">${icon(ic)}</div><h3>${name}</h3>
+    </div>`).join('');
+}
+
+function renderFaq() {
+  $('#faqs').innerHTML = SITE.faq.map(([question, answer]) => `
+    <details class="rv"><summary>${question}</summary><p>${answer}</p></details>`).join('');
+}
+
+function renderFounder() {
+  const f = SITE.founder;
+  $('#fav').textContent = f.name.split(' ').map((w) => w[0]).join('').slice(0, 2).toUpperCase();
+  $('#fq').textContent = '"' + L(f.quote) + '"';
+  $('#fc').innerHTML = `<b>${f.name}</b>, ${f.role}`;
+}
+
+/** "I need" drop-down in the contact form. */
+function renderNeedSelect() {
+  $('#needSel').innerHTML =
+    SITE.solutions.map((s) => `<option>${s.title}</option>`).join('') +
+    '<option>Custom / AI project</option><option>Not sure yet</option>';
+}
+
+/** Translates every element that has data-i="key" (see HI in config.js). */
+function applyTranslations() {
+  $$('[data-i]').forEach((el) => {
+    el.dataset.en = el.dataset.en || el.textContent;            // remember the English text
+    el.textContent = lang === 'hi' && HI[el.dataset.i] ? HI[el.dataset.i] : el.dataset.en;
+  });
+  $('#lang').textContent = lang === 'hi' ? 'EN' : 'हिंदी';
+  document.documentElement.lang = lang;
+}
+
+/** Builds the whole page. Called at start and whenever the language changes. */
+function renderAll() {
+  renderNav();
+  renderTechStrip();
+  renderValues();
+  renderFacts();
+  renderStats();
+  renderServices();
+  renderSolutions();
+  renderSecurity();
+  renderProcess();
+  renderRoadmap();
+  renderIndustries();
+  renderFaq();
+  renderFounder();
+  renderNeedSelect();
+  renderDemoActions();
+  applyTranslations();
+  observeReveals();
+}
+
+
+/* =========================================================================
+   3. LANGUAGE SWITCH
+   ========================================================================= */
+function toggleLanguage() {
+  lang = lang === 'en' ? 'hi' : 'en';
+  try { localStorage.setItem('lang', lang); } catch (_) { /* private mode: ignore */ }
+  renderAll();
+  renderArchitecture();
+  showRotatingWord();
+}
+
+
+/* =========================================================================
+   4. SCROLL REVEAL, COUNTERS AND SCROLL EFFECTS
+   ========================================================================= */
+
+/** Counts a number up from 0 (used by elements with data-c="number"). */
+function animateCounter(el) {
+  const target = +el.dataset.c;
+  const start = performance.now();
+  (function step(now) {
+    const p = Math.min((now - start) / 1400, 1);
+    el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))).toLocaleString('en-IN');
+    if (p < 1) requestAnimationFrame(step);
+  })(start);
+}
+
+/** Fades elements with class "rv" in when they scroll into view. */
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (!entry.isIntersecting) return;
+    entry.target.classList.add('in');
+    entry.target.querySelectorAll('[data-c]').forEach(animateCounter);
+    revealObserver.unobserve(entry.target);
+  });
+}, { threshold: 0.15 });
+
+function observeReveals() {
+  $$('.rv').forEach((el) => revealObserver.observe(el));
+}
+
+/** Soft glow that follows the mouse on cards. */
+document.addEventListener('mousemove', (e) => {
+  const card = e.target.closest && e.target.closest('.card');
+  if (!card) return;
+  const r = card.getBoundingClientRect();
+  card.style.setProperty('--mx', e.clientX - r.left + 'px');
+  card.style.setProperty('--my', e.clientY - r.top + 'px');
+});
+
+function initScrollEffects() {
+  // Highlight the menu link of the section you are reading.
+  const spy = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      $$('.menu a').forEach((a) => a.classList.toggle('on', a.getAttribute('href') === '#' + entry.target.id));
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  $$('main section[id]').forEach((s) => spy.observe(s));
+
+  // Process steps light up one by one.
+  new IntersectionObserver((entries) => {
+    if (!entries[0].isIntersecting) return;
+    $$('.step').forEach((s, i) => setTimeout(() => s.classList.add('on'), i * 320));
+    $('#steps').style.setProperty('--p', '90%');
+  }, { threshold: 0.4 }).observe($('#steps'));
+
+  // Progress bar, sticky header colour, back-to-top button.
+  addEventListener('scroll', () => {
+    const doc = document.documentElement;
+    $('#bar').style.width = (scrollY / (doc.scrollHeight - innerHeight)) * 100 + '%';
+    $('#hd').classList.toggle('s', scrollY > 30);
+    $('#up').classList.toggle('s', scrollY > 600);
+  }, { passive: true });
+  $('#up').onclick = () => scrollTo({ top: 0 });
+
+  // Mobile menu button.
+  $('#bur').onclick = () => {
+    const open = $('#menu').classList.toggle('o');
+    $('#bur').setAttribute('aria-expanded', open);
+  };
+  $('#menu').onclick = (e) => { if (e.target.tagName === 'A') $('#menu').classList.remove('o'); };
+}
+
+
+/* =========================================================================
+   5. ARCHITECTURE DIAGRAM + API TEST PANEL
+   ========================================================================= */
+const ARCH_ICONS = ['globe', 'phone', 'chat', 'zap', 'shield', 'cog', 'users', 'db', 'mail', 'bot', 'cloud', 'spark', 'chat', 'mail', 'db'];
+
+function renderArchitecture() {
+  $('#layers').innerHTML = SITE.architecture.map(([layerName, nodes], i) => `
+    ${i ? '<div class="link"></div>' : ''}
+    <div class="layer">
+      <h4>${layerName}</h4>
+      <div class="nodes">
+        ${nodes.map(([name], j) => `
+          <button class="node" data-a="${i}-${j}">${icon(ARCH_ICONS[(i * 3 + j) % ARCH_ICONS.length])}${name}</button>`).join('')}
+      </div>
+    </div>`).join('');
+
+  $('#ep').innerHTML = Object.keys(API.endpoints).map((name) => `<option>${name}</option>`).join('');
+  selectArchNode('0-0');
+}
+
+/** Shows the details of one component in the right-hand panel. */
+function selectArchNode(key) {
+  const [layer, node] = key.split('-');
+  const [name, description, route] = SITE.architecture[layer][1][node];
+  $$('.node').forEach((b) => b.classList.toggle('on', b.dataset.a === key));
+  $('#pt').textContent = name;
+  $('#pd').textContent = description;
+  $('#pc').textContent =
+    `// where your API plugs in\n${route}\n\n// in your code:\nawait API.call('endpointName', 'POST', data)`;
+}
+
+function initArchitecture() {
+  document.addEventListener('click', (e) => {
+    const node = e.target.closest('.node');
+    if (node) selectArchNode(node.dataset.a);
+  });
+
+  // "Send test request" button
+  $('#send').onclick = async () => {
+    API.base = $('#base').value.trim().replace(/\/$/, '');
+    $('#out').textContent = 'Sending...';
+    try {
+      const reply = await API.call($('#ep').value, 'GET');
+      $('#out').textContent = JSON.stringify(reply, null, 2);
+    } catch (err) {
+      $('#out').textContent = 'Error: ' + err.message;
+    }
+  };
+}
+
+
+/* =========================================================================
+   6. FORMS: contact, demo, newsletter
+   Each form sends its fields with API.call(endpointName, 'POST', data).
+   ========================================================================= */
+function wireForm(formSelector, endpointName, successMessage, statusSelector) {
+  const form = $(formSelector);
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const status = statusSelector ? $(statusSelector) : form.querySelector('.st');
+    status.textContent = 'Sending...';
+    try {
+      const reply = await API.call(endpointName, 'POST', Object.fromEntries(new FormData(form)));
+      form.reset();
+      status.textContent = '';
+      toast(successMessage + (reply.mock ? ' (demo mode)' : ''));
+      closeDemoModal();
+    } catch (err) {
+      status.textContent = 'Something went wrong. Please WhatsApp us.';
+    }
+  });
+}
+
+function openDemoModal() { $('#dm').classList.add('o'); }
+function closeDemoModal() { $('#dm').classList.remove('o'); }
+
+function initForms() {
+  wireForm('#cf', 'contact', 'Thank you! We will contact you soon.');
+  wireForm('#df', 'demo', 'Demo requested. We will call you.');
+  wireForm('#nf', 'newsletter', 'Subscribed. Welcome aboard!', '#ns');
+
+  // Every element with the attribute data-demo opens the demo pop-up.
+  document.addEventListener('click', (e) => { if (e.target.closest('[data-demo]')) openDemoModal(); });
+  $('#dx').onclick = closeDemoModal;
+  $('#dm').onclick = (e) => { if (e.target.id === 'dm') closeDemoModal(); };
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeDemoModal(); });
+}
+
+
+/* =========================================================================
+   7. LIVE DEMO: WhatsApp chat on the phone mock-up
+   ========================================================================= */
+let demoLanguage = DEMO.startLanguage;
+
+function renderDemoActions() {
+  $('#acts').innerHTML = DEMO.actions.map(([key, ic, title, small]) => `
+    <button class="act" data-k="${key}">
+      <span class="ic">${icon(ic)}</span>
+      <span>${L(title)}<small>${L(small)}</small></span>
+    </button>`).join('');
+}
+
+/** Shows "typing..." dots, then the message bubble. */
+function sendDemoMessage(key) {
+  const chat = $('#chat');
+  const typing = document.createElement('div');
+  typing.className = 'tp';
+  typing.innerHTML = '<i></i><i></i><i></i>';
+  chat.appendChild(typing);
+  chat.scrollTop = chat.scrollHeight;
+
+  setTimeout(() => {
+    typing.remove();
+    const time = new Date().toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit' });
+    const bubble = document.createElement('div');
+    bubble.className = 'bb';
+    bubble.innerHTML = `${DEMO.messages[key][demoLanguage]}<small>${time} ✓✓</small>`;
+    chat.appendChild(bubble);
+    chat.scrollTop = chat.scrollHeight;
+  }, 800);
+}
+
+function initLiveDemo() {
+  document.addEventListener('click', (e) => {
+    const action = e.target.closest('.act');
+    if (action) sendDemoMessage(action.dataset.k);
+
+    const langButton = e.target.closest('[data-dl]');
+    if (langButton) {
+      demoLanguage = langButton.dataset.dl;
+      $$('[data-dl]').forEach((b) => b.classList.toggle('on', b === langButton));
+    }
+    if (e.target.id === 'rs') $('#chat').innerHTML = '';   // reset chat
+  });
+
+  // Play the first messages automatically when the phone comes into view.
+  let played = false;
+  new IntersectionObserver((entries) => {
+    if (!entries[0].isIntersecting || played) return;
+    played = true;
+    DEMO.autoPlay.forEach((key, i) => setTimeout(() => sendDemoMessage(key), 600 + i * 2200));
+  }, { threshold: 0.35 }).observe($('#chat'));
+}
+
+
+/* =========================================================================
+   8. PLAN FINDER WIZARD  (settings are in WIZARD in config.js)
+   Step 0: who  ->  Step 1: needs  ->  Step 2: hours  ->  Step 3: result
+   ========================================================================= */
+const wizard = { step: 0, type: '', needs: [], hours: WIZARD.defaultHours };
+
+/** Works out modules, estimated hours saved and weeks to pilot. */
+function wizardResult() {
+  const count = wizard.needs.length;
+  const percent = Math.min(WIZARD.maxPercent, WIZARD.basePercent + count * WIZARD.perNeedPercent);
+  return {
+    percent,
+    saved: Math.round(wizard.hours * WIZARD.weeksPerMonth * percent / 100),
+    weeks: Math.max(2, Math.round(WIZARD.baseWeeks + count * WIZARD.weeksPerNeed)),
+    modules: ['Secure login & roles (core)', ...wizard.needs.map((i) => WIZARD.needs[i][1])],
+  };
+}
+
+/** Text sent to WhatsApp when the visitor shares the plan. */
+function wizardSummary() {
+  const r = wizardResult();
+  return `Hello Divanjal Nexsys! I used your plan finder.\n` +
+    `For: ${wizard.type}\n` +
+    `Needs: ${wizard.needs.map((i) => WIZARD.needs[i][0]).join(', ')}\n` +
+    `Admin hours/week: ${wizard.hours}\n` +
+    `Estimated saving: ~${r.saved} hrs/month`;
+}
+
+function renderWizard() {
+  const progress = `<div class="prog">${[0, 1, 2, 3].map((i) => `<i class="${i <= wizard.step ? 'on' : ''}"></i>`).join('')}</div>`;
+  let body = '';
+
+  if (wizard.step === 0) {
+    body = `<h3>Who are you building for?</h3>
+      <div class="chips">${WIZARD.types.map((t) =>
+        `<button class="chip ${wizard.type === t ? 'on' : ''}" data-wt="${t}">${t}</button>`).join('')}</div>`;
+  } else if (wizard.step === 1) {
+    body = `<h3>What do you need most? <small>(pick any)</small></h3>
+      <div class="chips">${WIZARD.needs.map(([label], i) =>
+        `<button class="chip ${wizard.needs.includes(i) ? 'on' : ''}" data-wn="${i}">${label}</button>`).join('')}</div>`;
+  } else if (wizard.step === 2) {
+    body = `<h3>How many hours a week does your team spend on manual admin?</h3>
+      <div class="rg">
+        <input type="range" id="wh" min="${WIZARD.minHours}" max="${WIZARD.maxHours}" value="${wizard.hours}" aria-label="Hours per week">
+        <b id="wv">${wizard.hours} hrs/week</b>
+      </div>`;
+  } else {
+    const r = wizardResult();
+    body = `<div class="res">
+      <div>
+        <h3>Your suggested plan</h3>
+        <ul>${r.modules.map((m) => `<li>${icon('check')}${m}</li>`).join('')}</ul>
+        <div class="tl">
+          <div><b>Week 1-2</b>Discovery, design and clear quote</div>
+          <div><b>Week 3-${r.weeks + 1}</b>Build, test and pilot with your team</div>
+          <div><b>Week ${r.weeks + 2}</b>Training and go-live</div>
+        </div>
+        <p class="sub" style="font-size:.78rem;margin-top:12px">Indicative timeline: about ${r.weeks} weeks to a working pilot. Final plan after a free discovery call.</p>
+      </div>
+      <div>
+        <div class="big"><b>~${r.saved}</b>hours saved every month
+          <small>Indicative estimate: assumes about ${r.percent}% of repetitive admin work is automated. Your real number depends on your workflow.</small>
+        </div>
+        <div style="margin-top:16px">
+          <input id="wnm" placeholder="Your name" aria-label="Name">
+          <input id="wph" type="tel" placeholder="Phone number" aria-label="Phone">
+          <button class="btn bp" id="wsend" style="width:100%;justify-content:center">Send plan to Divanjal</button>
+          <a class="btn bo2" style="width:100%;justify-content:center;margin-top:10px" target="_blank" rel="noopener"
+             href="${waLink(wizardSummary())}">Share on WhatsApp</a>
+        </div>
+      </div>
+    </div>`;
+  }
+
+  const nextDisabled = (wizard.step === 0 && !wizard.type) || (wizard.step === 1 && !wizard.needs.length);
+  const buttons = wizard.step < 3
+    ? `<div class="wnav">
+         <button class="btn bo2" id="wback" ${wizard.step ? '' : 'disabled'}>Back</button>
+         <button class="btn bp" id="wnext" ${nextDisabled ? 'disabled' : ''}>${wizard.step === 2 ? 'Get my plan' : 'Next'}</button>
+       </div>`
+    : `<div class="wnav"><button class="btn bo2" id="wre">Start over</button><span></span></div>`;
+
+  $('#wz').innerHTML = progress + body + buttons;
+}
+
+function initWizard() {
+  document.addEventListener('click', async (e) => {
+    const t = e.target.closest('[data-wt],[data-wn],#wnext,#wback,#wre,#wsend');
+    if (!t) return;
+
+    if (t.dataset.wt) { wizard.type = t.dataset.wt; renderWizard(); }
+    else if (t.dataset.wn !== undefined) {
+      const i = +t.dataset.wn;
+      wizard.needs = wizard.needs.includes(i) ? wizard.needs.filter((x) => x !== i) : [...wizard.needs, i];
+      renderWizard();
+    }
+    else if (t.id === 'wnext') { wizard.step++; renderWizard(); }
+    else if (t.id === 'wback') { wizard.step--; renderWizard(); }
+    else if (t.id === 'wre') { Object.assign(wizard, { step: 0, type: '', needs: [], hours: WIZARD.defaultHours }); renderWizard(); }
+    else if (t.id === 'wsend') {
+      const name = $('#wnm').value.trim();
+      const phone = $('#wph').value.trim();
+      if (!name || !phone) { toast('Please enter your name and phone.'); return; }
+      t.textContent = 'Sending...';
+      try {
+        const r = wizardResult();
+        const reply = await API.call('plan', 'POST', {
+          name, phone,
+          type: wizard.type,
+          needs: wizard.needs.map((i) => WIZARD.needs[i][0]),
+          hoursPerWeek: wizard.hours,
+          estimatedHoursSavedPerMonth: r.saved,
+        });
+        toast('Plan sent! We will call you soon.' + (reply.mock ? ' (demo mode)' : ''));
+        t.textContent = 'Sent';
+      } catch (_) {
+        t.textContent = 'Send plan to Divanjal';
+        toast('Something went wrong. Please WhatsApp us.');
+      }
+    }
+  });
+
+  // Slider: update the number without redrawing (keeps focus).
+  document.addEventListener('input', (e) => {
+    if (e.target.id !== 'wh') return;
+    wizard.hours = +e.target.value;
+    $('#wv').textContent = wizard.hours + ' hrs/week';
+  });
+
+  renderWizard();
+}
+
+
+/* =========================================================================
+   9. QUICK SEARCH (Ctrl + K, Cmd + K or "/")
+   ========================================================================= */
+function initQuickSearch() {
+  const panel = $('#cp');
+  const input = $('#cpq');
+  const listEl = $('#cpl');
+  let selected = 0;
+  let results = [];
+
+  /** All things you can find: sections and quick actions. */
+  const allItems = () => [
+    ...SEARCH_SECTIONS.map(([id, en, hi]) => ({
+      label: lang === 'hi' ? hi : en, kind: 'Go to', run: () => { location.hash = '#' + id; },
+    })),
+    { label: 'Book a demo', kind: 'Action', run: openDemoModal },
+    { label: 'Chat on WhatsApp', kind: 'Action', run: () => window.open(waLink(), '_blank') },
+    { label: 'Call ' + CONTACT.phone, kind: 'Action', run: () => { location.href = 'tel:' + CONTACT.phoneLink; } },
+    { label: 'Email ' + CONTACT.email, kind: 'Action', run: () => { location.href = 'mailto:' + CONTACT.email; } },
+    { label: 'Switch language (हिंदी / English)', kind: 'Action', run: () => $('#lang').click() },
+  ];
+
+  function draw() {
+    listEl.innerHTML = results
+      .map((item, i) => `<li data-n="${i}" class="${i === selected ? 'on' : ''}"><span>${item.label}</span><small>${item.kind}</small></li>`)
+      .join('') || '<li><span>No results</span></li>';
+  }
+  function filter() {
+    const text = input.value.toLowerCase().trim();
+    results = allItems().filter((item) => item.label.toLowerCase().includes(text));
+    selected = 0;
+    draw();
+  }
+  function open() { panel.classList.add('o'); input.value = ''; filter(); setTimeout(() => input.focus(), 60); }
+  function close() { panel.classList.remove('o'); }
+  function choose(i) { const item = results[i]; if (!item) return; close(); setTimeout(item.run, 120); }
+
+  input.oninput = filter;
+  listEl.onclick = (e) => { const li = e.target.closest('li[data-n]'); if (li) choose(+li.dataset.n); };
+  panel.onclick = (e) => { if (e.target === panel) close(); };
+  $('#cpbtn').onclick = open;
+
+  document.addEventListener('keydown', (e) => {
+    const typingInField = /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName) && document.activeElement !== input;
+    const isOpen = panel.classList.contains('o');
+
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); isOpen ? close() : open(); }
+    else if (e.key === '/' && !typingInField && !isOpen) { e.preventDefault(); open(); }
+    else if (isOpen) {
+      if (e.key === 'Escape') close();
+      else if (e.key === 'ArrowDown') { e.preventDefault(); selected = Math.min(selected + 1, results.length - 1); draw(); }
+      else if (e.key === 'ArrowUp') { e.preventDefault(); selected = Math.max(selected - 1, 0); draw(); }
+      else if (e.key === 'Enter') { e.preventDefault(); choose(selected); }
+    }
+  });
+}
+
+
+/* =========================================================================
+   10. HERO EFFECTS
+   ========================================================================= */
+
+/* ---- Rotating word in the headline ---- */
+let rotatingIndex = 0;
+const rotatingEl = $('#rot');
+
+function showRotatingWord() {
+  rotatingEl.textContent = SITE.rotatingWords[lang][rotatingIndex];
+}
+
+function initRotatingWord() {
+  rotatingEl.style.transition = 'opacity .3s';
+  setInterval(() => {
+    rotatingIndex = (rotatingIndex + 1) % SITE.rotatingWords.en.length;
+    rotatingEl.style.opacity = 0;
+    setTimeout(() => { showRotatingWord(); rotatingEl.style.opacity = 1; }, 300);
+  }, 2400);
+}
+
+/* ---- 3D tilt on the sample dashboard (mouse devices only) ---- */
+function initTilt() {
+  const card = $('#tilt');
+  const area = card.parentElement.parentElement;
+  if (!matchMedia('(hover:hover)').matches) return;
+  area.onmousemove = (e) => {
+    const r = card.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width - 0.5;
+    const y = (e.clientY - r.top) / r.height - 0.5;
+    card.style.transform = `rotateY(${x * 10}deg) rotateX(${-y * 10}deg)`;
+  };
+  area.onmouseleave = () => { card.style.transform = ''; };
+}
+
+/* ---- Moving dots-and-lines network behind the hero ---- */
+function initNetworkCanvas() {
+  const canvas = $('#net');
+  const ctx = canvas.getContext('2d');
+  const reduceMotion = matchMedia('(prefers-reduced-motion:reduce)').matches;
+  const mouse = { x: -999, y: -999 };
+  let width, height, dots = [];
+
+  function resize() {
+    width = canvas.width = canvas.offsetWidth;
+    height = canvas.height = canvas.offsetHeight;
+    const count = Math.min(80, Math.floor(width / 16));      // fewer dots on small screens
+    dots = Array.from({ length: count }, () => ({
+      x: Math.random() * width, y: Math.random() * height,
+      vx: (Math.random() - 0.5) * 0.4, vy: (Math.random() - 0.5) * 0.4,
+    }));
+  }
+
+  function frame() {
+    ctx.clearRect(0, 0, width, height);
+    dots.forEach((a, i) => {
+      if (!reduceMotion) { a.x += a.vx; a.y += a.vy; }
+      if (a.x < 0 || a.x > width) a.vx *= -1;
+      if (a.y < 0 || a.y > height) a.vy *= -1;
+
+      ctx.fillStyle = 'rgba(0,216,255,.8)';
+      ctx.beginPath(); ctx.arc(a.x, a.y, 1.8, 0, 7); ctx.fill();
+
+      // lines between nearby dots
+      for (let j = i + 1; j < dots.length; j++) {
+        const b = dots[j];
+        const d = Math.hypot(a.x - b.x, a.y - b.y);
+        if (d < 120) {
+          ctx.strokeStyle = `rgba(56,189,248,${0.28 * (1 - d / 120)})`;
+          ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+        }
+      }
+      // lines to the mouse
+      const dm = Math.hypot(a.x - mouse.x, a.y - mouse.y);
+      if (dm < 150) {
+        ctx.strokeStyle = `rgba(255,255,255,${0.4 * (1 - dm / 150)})`;
+        ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(mouse.x, mouse.y); ctx.stroke();
+      }
+    });
+    if (!reduceMotion) requestAnimationFrame(frame);
+  }
+
+  resize();
+  frame();
+  addEventListener('resize', resize);
+  canvas.parentElement.onmousemove = (e) => {
+    const r = canvas.getBoundingClientRect();
+    mouse.x = e.clientX - r.left;
+    mouse.y = e.clientY - r.top;
+  };
+}
+
+/* ---- Green "team online now" chip, based on Indian time and SITE.hours ---- */
+function initOnlineStatus() {
+  const chip = $('#liveChip');
+  const now = new Date(new Date().toLocaleString('en-US', { timeZone: 'Asia/Kolkata' }));
+  const h = SITE.hours;
+  const online = h.days.includes(now.getDay()) && now.getHours() >= h.from && now.getHours() < h.to;
+  chip.className = 'chipst ' + (online ? 'on' : 'off');
+  chip.textContent = online ? 'Our team is online now' : `Offline now. We reply from ${h.from}:00 IST`;
+}
+
+
+/* =========================================================================
+   11. START-UP
+   ========================================================================= */
+function init() {
+  document.documentElement.classList.add('js');
+  try { if (localStorage.getItem('lang') === 'hi') lang = 'hi'; } catch (_) { /* ignore */ }
+
+  fillIcons();
+  applyContact();
+  showRotatingWord();
+  $('#y').textContent = new Date().getFullYear();
+
+  renderAll();
+  initSolutionTabs();
+  renderArchitecture();
+  initArchitecture();
+  initForms();
+  initLiveDemo();
+  initWizard();
+  initQuickSearch();
+  initScrollEffects();
+  initRotatingWord();
+  initTilt();
+  initNetworkCanvas();
+  initOnlineStatus();
+
+  $('#lang').onclick = toggleLanguage;
+
+  setTimeout(() => $('#pre').classList.add('x'), 650);                        // hide preloader
+  setTimeout(() => $$('.dash [data-c]').forEach(animateCounter), 900);        // hero dashboard numbers
+}
+
+init();
+
+  </script>
+
+  <!-- ASSETS: logo and favicon stored inside this file. Do not edit. -->
+  <script>
+    const LOGO = "data:image/webp;base64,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";
+    const FAVICON = "data:image/png;base64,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";
+    document.querySelectorAll("[data-logo]").forEach(function (img) { img.src = LOGO; });
+    document.getElementById("favicon").href = FAVICON;
+  </script>
+</body>
+
+</html>
